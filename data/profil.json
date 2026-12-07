@@ -55,28 +55,6 @@
       }
     }
   ],
-  "experiences": [
-    {
-      "titre": {
-        "fr": "Professeur certifié d'électronique · depuis 2019",
-        "en": "Certified electronics teacher · since 2019"
-      },
-      "detail": {
-        "fr": "Lycée Technique de Koudougou · Enseignement secondaire technique.",
-        "en": "Lycée Technique de Koudougou · Technical secondary education."
-      }
-    },
-    {
-      "titre": {
-        "fr": "Enseignant vacataire · depuis 2022",
-        "en": "Part-time lecturer · since 2022"
-      },
-      "detail": {
-        "fr": "Université Privée Catholique Saint Joseph · Enseignement supérieur en informatique et réseaux.",
-        "en": "Université Privée Catholique Saint Joseph · Higher education in computing and networking."
-      }
-    }
-  ],
   "certifications": [
     {
       "titre": {
@@ -86,8 +64,7 @@
       "detail": {
         "fr": "Certification en management de projets délivrée par le Project Management Institute (PMI), 2026.",
         "en": "Project management certification awarded by the Project Management Institute (PMI), 2026."
-      },
-      "lien": ""
+      }
     },
     {
       "titre": {
@@ -97,8 +74,7 @@
       "detail": {
         "fr": "Certification professionnelle pour l'enseignement dans les établissements techniques.",
         "en": "Professional certification for teaching in technical institutions."
-      },
-      "lien": ""
+      }
     },
     {
       "titre": {
@@ -108,8 +84,7 @@
       "detail": {
         "fr": "Certification professionnelle d'aptitude à l'enseignement technique.",
         "en": "Professional certification of aptitude for technical education."
-      },
-      "lien": ""
+      }
     }
   ],
   "expertises": [
