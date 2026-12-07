@@ -1,0 +1,106 @@
+{
+  "entete": {
+    "surtitre": {
+      "fr": "Collaborer",
+      "en": "Work together"
+    },
+    "titre": {
+      "fr": "Travaillons ensemble",
+      "en": "Let’s work together"
+    },
+    "intro": {
+      "fr": "Quatre façons de collaborer, selon votre besoin.",
+      "en": "Four ways to collaborate, depending on your needs."
+    }
+  },
+  "collaborations": [
+    {
+      "titre": {
+        "fr": "Enseignement & co-encadrement",
+        "en": "Teaching & co-supervision"
+      },
+      "texte": {
+        "fr": "Interventions en cours, encadrement de mémoires et de projets en informatique, réseaux et cybersécurité.",
+        "en": "Guest lectures, supervision of theses and projects in computing, networking and cybersecurity."
+      },
+      "sujet_courriel": "Enseignement ou co-encadrement"
+    },
+    {
+      "titre": {
+        "fr": "Projets de recherche",
+        "en": "Research projects"
+      },
+      "texte": {
+        "fr": "Sécurité des réseaux programmables, détection d’intrusions et apprentissage automatique ou fédéré.",
+        "en": "Programmable network security, intrusion detection, and machine or federated learning."
+      },
+      "sujet_courriel": "Collaboration de recherche"
+    },
+    {
+      "titre": {
+        "fr": "Formations & ateliers",
+        "en": "Training & workshops"
+      },
+      "texte": {
+        "fr": "Cybersécurité appliquée, Python et IA, réseaux et ingénierie pédagogique, adaptés à votre public.",
+        "en": "Applied cybersecurity, Python and AI, networking and instructional design, tailored to your audience."
+      },
+      "sujet_courriel": "Demande de formation"
+    },
+    {
+      "titre": {
+        "fr": "Expertise réseaux & cybersécurité",
+        "en": "Network & cybersecurity expertise"
+      },
+      "texte": {
+        "fr": "Conseil sur l’architecture réseau, la virtualisation et la sécurité, pour les établissements et les organisations.",
+        "en": "Advice on network architecture, virtualization and security for institutions and organizations."
+      },
+      "sujet_courriel": "Expertise réseaux et cybersécurité"
+    }
+  ],
+  "bandeau": {
+    "surtitre": {
+      "fr": "Collaboration & opportunités",
+      "en": "Collaboration & opportunities"
+    },
+    "titre": {
+      "fr": "Échangeons sur vos projets.",
+      "en": "Let’s discuss your project."
+    },
+    "texte": {
+      "fr": "Pour une collaboration scientifique, un enseignement, une intervention ou une mission de formation, vous pouvez me contacter directement par courriel.",
+      "en": "For research collaboration, teaching, speaking or training engagements, please contact me by email."
+    }
+  },
+  "formulaire_titre": {
+    "fr": "Écrivez-moi",
+    "en": "Write to me"
+  },
+  "formulaire_intro": {
+    "fr": "Décrivez votre besoin : je vous répondrai par courriel.",
+    "en": "Describe what you need and I will reply by email."
+  },
+  "objets": [
+    {
+      "fr": "Formation ou atelier",
+      "en": "Training or workshop"
+    },
+    {
+      "fr": "Collaboration scientifique",
+      "en": "Research collaboration"
+    },
+    {
+      "fr": "Enseignement ou encadrement",
+      "en": "Teaching or supervision"
+    },
+    {
+      "fr": "Expertise réseaux et cybersécurité",
+      "en": "Network & cybersecurity expertise"
+    },
+    {
+      "fr": "Autre demande",
+      "en": "Other request"
+    }
+  ]
+}

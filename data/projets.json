@@ -1,0 +1,161 @@
+{
+  "entete": {
+    "surtitre": {
+      "fr": "Recherche appliquée",
+      "en": "Applied research"
+    },
+    "titre": {
+      "fr": "Projets & encadrement",
+      "en": "Projects & supervision"
+    },
+    "intro": {
+      "fr": "Travaux de recherche, expérimentations réseau et accompagnement scientifique des étudiants.",
+      "en": "Research projects, network experiments and scientific guidance for students."
+    }
+  },
+  "principal": {
+    "surtitre": {
+      "fr": "Projet de recherche présenté",
+      "en": "Featured research project"
+    },
+    "titre": "DEFEND-SDN",
+    "texte": {
+      "fr": "Architecture de défense pour les réseaux SDN, construite autour de trois étapes complémentaires : détection rapide, classification fiable et apprentissage collaboratif entre contrôleurs. Elle est évaluée par émulation sous Mininet avec le contrôleur Ryu.",
+      "en": "Defense architecture for SDN built around three complementary stages: fast detection, reliable classification and collaborative learning across controllers. It is evaluated through emulation in Mininet with the Ryu controller."
+    },
+    "etapes": [
+      {
+        "titre": {
+          "fr": "Détecter",
+          "en": "Detect"
+        },
+        "texte": {
+          "fr": "Une entropie dynamique repère rapidement les écarts de trafic suspects au niveau du contrôleur.",
+          "en": "Dynamic entropy quickly flags suspicious traffic deviations at the controller level."
+        }
+      },
+      {
+        "titre": {
+          "fr": "Classifier",
+          "en": "Classify"
+        },
+        "texte": {
+          "fr": "Un modèle hybride XGBoost–DNN confirme et classe les attaques DDoS.",
+          "en": "A hybrid XGBoost–DNN model confirms and classifies DDoS attacks."
+        }
+      },
+      {
+        "titre": {
+          "fr": "Partager",
+          "en": "Share"
+        },
+        "texte": {
+          "fr": "L’apprentissage fédéré permet à plusieurs contrôleurs d’apprendre ensemble sans échanger leurs données brutes.",
+          "en": "Federated learning lets several controllers learn together without exchanging raw data."
+        }
+      }
+    ],
+    "outils": [
+      "Mininet",
+      "Ryu",
+      "XGBoost–DNN",
+      "Federated Learning",
+      "Entropie dynamique | Dynamic entropy"
+    ],
+    "liens": [
+      {
+        "libelle": "ICECET 2025",
+        "url": "https://doi.org/10.1109/ICECET63943.2025.11472272"
+      },
+      {
+        "libelle": "ICIN 2026",
+        "url": "https://doi.org/10.1109/ICIN69025.2026.11481850"
+      },
+      {
+        "libelle": "ICSC 2025",
+        "url": "https://doi.org/10.1109/ICSC65596.2025.11139942"
+      }
+    ]
+  },
+  "autres": [
+    {
+      "surtitre": {
+        "fr": "Étude comparative",
+        "en": "Comparative study"
+      },
+      "titre": {
+        "fr": "Benchmark des contrôleurs SDN",
+        "en": "SDN controller benchmark"
+      },
+      "texte": {
+        "fr": "Évaluation expérimentale des contrôleurs Floodlight, ONOS, OpenDaylight et Ryu selon plusieurs topologies et métriques (latence, débit, gigue), pour guider le choix d’un contrôleur.",
+        "en": "Experimental evaluation of the Floodlight, ONOS, OpenDaylight and Ryu controllers across several topologies and metrics (latency, throughput, jitter) to guide controller selection."
+      },
+      "outils": [
+        "Floodlight",
+        "ONOS",
+        "OpenDaylight",
+        "Ryu"
+      ]
+    },
+    {
+      "surtitre": {
+        "fr": "Étude comparative",
+        "en": "Comparative study"
+      },
+      "titre": {
+        "fr": "Deep learning pour la détection DDoS",
+        "en": "Deep learning for DDoS detection"
+      },
+      "texte": {
+        "fr": "Comparaison de modèles CNN, DNN, LSTM, GRU et RNN pour la détection des attaques DDoS, afin d’identifier les architectures les plus adaptées au trafic SDN.",
+        "en": "Comparison of CNN, DNN, LSTM, GRU and RNN models for DDoS detection, to identify the architectures best suited to SDN traffic."
+      },
+      "outils": [
+        "CNN",
+        "LSTM",
+        "GRU",
+        "RNN"
+      ]
+    },
+    {
+      "surtitre": {
+        "fr": "Pédagogie",
+        "en": "Pedagogy"
+      },
+      "titre": {
+        "fr": "Simulation en génie électrique",
+        "en": "Simulation in electrical engineering"
+      },
+      "texte": {
+        "fr": "Travaux de master en andragogie sur l’intégration des logiciels de simulation dans la formation en génie électrique, pour rapprocher théorie et pratique.",
+        "en": "Master’s research in adult education on integrating simulation software into electrical engineering training, to bring theory and practice closer."
+      },
+      "outils": [
+        "Simulation",
+        "Andragogie | Andragogy",
+        "Génie électrique | Electrical engineering"
+      ]
+    }
+  ],
+  "encadrement": {
+    "titre": {
+      "fr": "Encadrement & collaborations",
+      "en": "Supervision & collaboration"
+    },
+    "points": [
+      {
+        "fr": "Accompagnement de mémoires et projets en informatique, réseaux et cybersécurité.",
+        "en": "Supervision of theses and student projects in computing, networks and cybersecurity."
+      },
+      {
+        "fr": "Étude de la détection d’intrusions et de la sécurité des réseaux programmables.",
+        "en": "Research on intrusion detection and programmable network security."
+      },
+      {
+        "fr": "Travaux à l’interface de l’intelligence artificielle et de l’éducation.",
+        "en": "Work at the intersection of artificial intelligence and education."
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "nom": "Dr Rolph Abraham YAO",
+  "initiales": "RY",
+  "photo": "images/photo.jpg",
+  "titre_onglet": {
+    "fr": "Dr Rolph Abraham YAO | Recherche, cybersécurité & enseignement",
+    "en": "Dr Rolph Abraham YAO | Research, Cybersecurity & Teaching"
+  },
+  "description": {
+    "fr": "Portfolio académique de Dr Rolph Abraham YAO : cybersécurité, réseaux SDN, détection DDoS, intelligence artificielle, recherche, enseignement et formation.",
+    "en": "Academic portfolio of Dr Rolph Abraham YAO: cybersecurity, SDN, DDoS detection, artificial intelligence, research, teaching and training."
+  },
+  "accroche": {
+    "fr": "Recherche · Innovation · Transmission",
+    "en": "Research · Innovation · Education"
+  },
+  "role": {
+    "fr": "Docteur en informatique · Réseaux SDN · Cybersécurité & intelligence artificielle",
+    "en": "PhD in Computer Science · SDN · Cybersecurity & Artificial Intelligence"
+  },
+  "presentation": {
+    "fr": "Je mène des recherches sur la sécurité des réseaux programmables, la détection des attaques DDoS et l'apprentissage automatique, avec un intérêt particulier pour les approches hybrides et fédérées. J'enseigne également l'informatique, l'électronique et les technologies des réseaux.",
+    "en": "My research focuses on programmable network security, DDoS attack detection and machine learning, with particular interest in hybrid and federated approaches. I also teach computer science, electronics and networking technologies."
+  },
+  "mots_cles": [
+    "Software-Defined Networking",
+    "DDoS Detection",
+    "Machine Learning",
+    "Federated Learning",
+    "Pédagogie & formation | Pedagogy & training"
+  ],
+  "affiliation": {
+    "fr": "Université Joseph KI-ZERBO\nLaboratoire de Mathématiques et Informatique (LAMI)\nOuagadougou · Burkina Faso",
+    "en": "Joseph KI-ZERBO University\nMathematics and Computer Science Laboratory (LAMI)\nOuagadougou · Burkina Faso"
+  },
+  "email": "abraham.yao@ujkz.bf",
+  "orcid": "0009-0005-2472-135X",
+  "linkedin": "https://www.linkedin.com/in/rolph-abraham-yao-a16249311/",
+  "ville": {
+    "fr": "Ouagadougou, Burkina Faso",
+    "en": "Ouagadougou, Burkina Faso"
+  },
+  "statistiques": [
+    {
+      "valeur": "06",
+      "libelle": {
+        "fr": "Publications sélectionnées",
+        "en": "Selected publications"
+      }
+    },
+    {
+      "valeur": "03",
+      "libelle": {
+        "fr": "Axes de recherche",
+        "en": "Research areas"
+      }
+    },
+    {
+      "valeur": "SDN · IA",
+      "libelle": {
+        "fr": "Expertises principales",
+        "en": "Core expertise"
+      }
+    }
+  ],
+  "whatsapp": "",
+  "rendez_vous": "",
+  "formspree": "",
+  "pied_de_page": {
+    "fr": "Recherche · Enseignement · Innovation",
+    "en": "Research · Teaching · Innovation"
+  }
+}

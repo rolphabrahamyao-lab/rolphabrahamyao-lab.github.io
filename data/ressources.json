@@ -1,0 +1,584 @@
+{
+  "entete": {
+    "surtitre": {
+      "fr": "Ressources pédagogiques",
+      "en": "Learning resources"
+    },
+    "titre": {
+      "fr": "Ressources pour apprendre",
+      "en": "Resources to learn"
+    },
+    "intro": {
+      "fr": "Cours et exercices à télécharger, quiz d’auto-évaluation, glossaire et conseils de cybersécurité pour tous.",
+      "en": "Downloadable courses and exercises, self-assessment quiz, glossary and cybersecurity tips for everyone."
+    }
+  },
+  "quiz": [
+    {
+      "question": {
+        "fr": "Que signifie DDoS ?",
+        "en": "What does DDoS stand for?"
+      },
+      "choix": [
+        {
+          "fr": "Distributed Denial of Service",
+          "en": "Distributed Denial of Service"
+        },
+        {
+          "fr": "Data Download over Secure link",
+          "en": "Data Download over Secure link"
+        },
+        {
+          "fr": "Direct Domain Over Server",
+          "en": "Direct Domain Over Server"
+        },
+        {
+          "fr": "Dynamic Defense of Systems",
+          "en": "Dynamic Defense of Systems"
+        }
+      ],
+      "bonne_reponse": 1,
+      "explication": {
+        "fr": "Une attaque par déni de service distribué sature un service avec des requêtes venant de nombreuses sources pour le rendre indisponible.",
+        "en": "A distributed denial-of-service attack floods a service with requests from many sources to make it unavailable."
+      }
+    },
+    {
+      "question": {
+        "fr": "Dans un réseau SDN, quel est le rôle du contrôleur ?",
+        "en": "In an SDN network, what is the controller’s role?"
+      },
+      "choix": [
+        {
+          "fr": "Centraliser le contrôle et programmer les commutateurs",
+          "en": "Centralize control and program the switches"
+        },
+        {
+          "fr": "Stocker les fichiers des utilisateurs",
+          "en": "Store users’ files"
+        },
+        {
+          "fr": "Remplacer le pare-feu",
+          "en": "Replace the firewall"
+        },
+        {
+          "fr": "Alimenter les équipements en électricité",
+          "en": "Power the equipment"
+        }
+      ],
+      "bonne_reponse": 1,
+      "explication": {
+        "fr": "Le SDN sépare le plan de contrôle du plan de données : le contrôleur décide, les commutateurs transmettent.",
+        "en": "SDN separates the control plane from the data plane: the controller decides, the switches forward."
+      }
+    },
+    {
+      "question": {
+        "fr": "Quel protocole relie couramment un contrôleur SDN aux commutateurs ?",
+        "en": "Which protocol commonly links an SDN controller to switches?"
+      },
+      "choix": [
+        {
+          "fr": "SMTP",
+          "en": "SMTP"
+        },
+        {
+          "fr": "OpenFlow",
+          "en": "OpenFlow"
+        },
+        {
+          "fr": "FTP",
+          "en": "FTP"
+        },
+        {
+          "fr": "POP3",
+          "en": "POP3"
+        }
+      ],
+      "bonne_reponse": 2,
+      "explication": {
+        "fr": "OpenFlow permet au contrôleur d’installer des règles de transmission dans les commutateurs.",
+        "en": "OpenFlow lets the controller install forwarding rules in switches."
+      }
+    },
+    {
+      "question": {
+        "fr": "Le phishing consiste à…",
+        "en": "Phishing consists of…"
+      },
+      "choix": [
+        {
+          "fr": "Chiffrer le disque dur de la victime",
+          "en": "Encrypting the victim’s hard drive"
+        },
+        {
+          "fr": "Tromper quelqu’un avec un faux message pour obtenir ses informations",
+          "en": "Tricking someone with a fake message to obtain their information"
+        },
+        {
+          "fr": "Saturer un site web",
+          "en": "Flooding a website"
+        },
+        {
+          "fr": "Réparer une faille logicielle",
+          "en": "Fixing a software flaw"
+        }
+      ],
+      "bonne_reponse": 2,
+      "explication": {
+        "fr": "L’hameçonnage imite un expéditeur de confiance pour voler identifiants ou données bancaires.",
+        "en": "Phishing imitates a trusted sender to steal credentials or banking data."
+      }
+    },
+    {
+      "question": {
+        "fr": "Quel outil capture et analyse le trafic réseau ?",
+        "en": "Which tool captures and analyzes network traffic?"
+      },
+      "choix": [
+        {
+          "fr": "Nmap",
+          "en": "Nmap"
+        },
+        {
+          "fr": "Wireshark",
+          "en": "Wireshark"
+        },
+        {
+          "fr": "Mininet",
+          "en": "Mininet"
+        },
+        {
+          "fr": "Jupyter",
+          "en": "Jupyter"
+        }
+      ],
+      "bonne_reponse": 2,
+      "explication": {
+        "fr": "Wireshark affiche les paquets qui circulent, ce qui aide à comprendre ou à diagnostiquer un réseau.",
+        "en": "Wireshark displays the packets in transit, which helps understand or troubleshoot a network."
+      }
+    },
+    {
+      "question": {
+        "fr": "Quel outil découvre les machines et les ports ouverts d’un réseau ?",
+        "en": "Which tool discovers hosts and open ports on a network?"
+      },
+      "choix": [
+        {
+          "fr": "Nmap",
+          "en": "Nmap"
+        },
+        {
+          "fr": "Excel",
+          "en": "Excel"
+        },
+        {
+          "fr": "Wireshark",
+          "en": "Wireshark"
+        },
+        {
+          "fr": "Ryu",
+          "en": "Ryu"
+        }
+      ],
+      "bonne_reponse": 1,
+      "explication": {
+        "fr": "Nmap sonde un réseau pour lister les hôtes actifs et leurs services. À n’utiliser que sur des réseaux autorisés.",
+        "en": "Nmap probes a network to list active hosts and their services. Use it only on networks you are authorized to test."
+      }
+    },
+    {
+      "question": {
+        "fr": "Quel mot de passe est le plus sûr ?",
+        "en": "Which password is the safest?"
+      },
+      "choix": [
+        {
+          "fr": "123456",
+          "en": "123456"
+        },
+        {
+          "fr": "Prénom + année de naissance",
+          "en": "First name + birth year"
+        },
+        {
+          "fr": "Une longue phrase de passe, unique pour ce compte",
+          "en": "A long passphrase, unique to this account"
+        },
+        {
+          "fr": "Le même mot de passe partout",
+          "en": "The same password everywhere"
+        }
+      ],
+      "bonne_reponse": 3,
+      "explication": {
+        "fr": "La longueur et l’unicité comptent plus que la complexité apparente. Un gestionnaire de mots de passe aide à en avoir un par compte.",
+        "en": "Length and uniqueness matter more than apparent complexity. A password manager helps keep one per account."
+      }
+    },
+    {
+      "question": {
+        "fr": "Que permet l’apprentissage fédéré ?",
+        "en": "What does federated learning enable?"
+      },
+      "choix": [
+        {
+          "fr": "Entraîner un modèle à plusieurs sans centraliser les données brutes",
+          "en": "Training a model collaboratively without centralizing raw data"
+        },
+        {
+          "fr": "Supprimer tous les virus",
+          "en": "Removing all viruses"
+        },
+        {
+          "fr": "Accélérer la connexion Internet",
+          "en": "Speeding up the Internet connection"
+        },
+        {
+          "fr": "Chiffrer les e-mails",
+          "en": "Encrypting emails"
+        }
+      ],
+      "bonne_reponse": 1,
+      "explication": {
+        "fr": "Chaque participant entraîne le modèle sur ses données et ne partage que les paramètres appris.",
+        "en": "Each participant trains the model on its own data and shares only the learned parameters."
+      }
+    },
+    {
+      "question": {
+        "fr": "Pourquoi l’entropie du trafic aide-t-elle à détecter un DDoS ?",
+        "en": "Why does traffic entropy help detect a DDoS?"
+      },
+      "choix": [
+        {
+          "fr": "Elle mesure la vitesse du processeur",
+          "en": "It measures CPU speed"
+        },
+        {
+          "fr": "Elle mesure la dispersion du trafic, que l’attaque modifie brutalement",
+          "en": "It measures traffic dispersion, which an attack changes sharply"
+        },
+        {
+          "fr": "Elle compte les utilisateurs connectés",
+          "en": "It counts connected users"
+        },
+        {
+          "fr": "Elle chiffre les paquets",
+          "en": "It encrypts packets"
+        }
+      ],
+      "bonne_reponse": 2,
+      "explication": {
+        "fr": "Pendant une attaque, de nombreux paquets visent la même cible : la variété du trafic chute, et l’entropie le révèle.",
+        "en": "During an attack, many packets target the same victim: traffic variety drops, and entropy reveals it."
+      }
+    },
+    {
+      "question": {
+        "fr": "À quoi sert la double authentification ?",
+        "en": "What is two-factor authentication for?"
+      },
+      "choix": [
+        {
+          "fr": "Ajouter une seconde preuve d’identité en plus du mot de passe",
+          "en": "Adding a second proof of identity on top of the password"
+        },
+        {
+          "fr": "Utiliser deux mots de passe identiques",
+          "en": "Using two identical passwords"
+        },
+        {
+          "fr": "Se connecter plus vite",
+          "en": "Logging in faster"
+        },
+        {
+          "fr": "Éviter les mises à jour",
+          "en": "Avoiding updates"
+        }
+      ],
+      "bonne_reponse": 1,
+      "explication": {
+        "fr": "Même si le mot de passe est volé, le second facteur (code, application, clé) bloque l’accès.",
+        "en": "Even if the password is stolen, the second factor (code, app, key) blocks access."
+      }
+    }
+  ],
+  "glossaire": [
+    {
+      "terme": {
+        "fr": "SDN (réseau défini par logiciel)",
+        "en": "SDN (software-defined networking)"
+      },
+      "definition": {
+        "fr": "Architecture qui sépare le contrôle du réseau de la transmission des données, pour le piloter de façon centralisée et programmable.",
+        "en": "Architecture that separates network control from data forwarding so the network can be managed centrally and programmatically."
+      }
+    },
+    {
+      "terme": {
+        "fr": "Contrôleur SDN",
+        "en": "SDN controller"
+      },
+      "definition": {
+        "fr": "Logiciel central qui décide des règles de transmission et les envoie aux commutateurs.",
+        "en": "Central software that decides forwarding rules and sends them to switches."
+      }
+    },
+    {
+      "terme": {
+        "fr": "OpenFlow",
+        "en": "OpenFlow"
+      },
+      "definition": {
+        "fr": "Protocole standard de communication entre un contrôleur SDN et les commutateurs.",
+        "en": "Standard protocol for communication between an SDN controller and switches."
+      }
+    },
+    {
+      "terme": {
+        "fr": "DDoS",
+        "en": "DDoS"
+      },
+      "definition": {
+        "fr": "Attaque par déni de service distribué : un service est saturé de requêtes venant de nombreuses machines.",
+        "en": "Distributed denial of service: a service is flooded with requests from many machines."
+      }
+    },
+    {
+      "terme": {
+        "fr": "Entropie (trafic réseau)",
+        "en": "Entropy (network traffic)"
+      },
+      "definition": {
+        "fr": "Mesure de la variété du trafic. Une chute ou un pic soudain peut signaler une attaque.",
+        "en": "A measure of traffic variety. A sudden drop or spike may signal an attack."
+      }
+    },
+    {
+      "terme": {
+        "fr": "Machine learning",
+        "en": "Machine learning"
+      },
+      "definition": {
+        "fr": "Méthodes où un programme apprend à partir d’exemples plutôt que de suivre des règles écrites à la main.",
+        "en": "Methods where a program learns from examples rather than following hand-written rules."
+      }
+    },
+    {
+      "terme": {
+        "fr": "Deep learning",
+        "en": "Deep learning"
+      },
+      "definition": {
+        "fr": "Apprentissage automatique fondé sur des réseaux de neurones à plusieurs couches.",
+        "en": "Machine learning based on multi-layer neural networks."
+      }
+    },
+    {
+      "terme": {
+        "fr": "Apprentissage fédéré",
+        "en": "Federated learning"
+      },
+      "definition": {
+        "fr": "Entraînement collaboratif d’un modèle où les données restent chez chaque participant.",
+        "en": "Collaborative model training where data stays with each participant."
+      }
+    },
+    {
+      "terme": {
+        "fr": "XGBoost",
+        "en": "XGBoost"
+      },
+      "definition": {
+        "fr": "Algorithme d’arbres de décision boostés, rapide et performant pour classer des données tabulaires.",
+        "en": "Boosted decision-tree algorithm, fast and effective for classifying tabular data."
+      }
+    },
+    {
+      "terme": {
+        "fr": "DNN",
+        "en": "DNN"
+      },
+      "definition": {
+        "fr": "Réseau de neurones profond (Deep Neural Network), capable d’apprendre des motifs complexes.",
+        "en": "Deep Neural Network, able to learn complex patterns."
+      }
+    },
+    {
+      "terme": {
+        "fr": "Mininet",
+        "en": "Mininet"
+      },
+      "definition": {
+        "fr": "Émulateur qui crée un réseau virtuel (hôtes, commutateurs, liens) sur un seul ordinateur.",
+        "en": "Emulator that creates a virtual network (hosts, switches, links) on a single computer."
+      }
+    },
+    {
+      "terme": {
+        "fr": "Ryu",
+        "en": "Ryu"
+      },
+      "definition": {
+        "fr": "Contrôleur SDN libre écrit en Python, souvent utilisé pour l’enseignement et la recherche.",
+        "en": "Open-source SDN controller written in Python, often used for teaching and research."
+      }
+    },
+    {
+      "terme": {
+        "fr": "QoS",
+        "en": "QoS"
+      },
+      "definition": {
+        "fr": "Qualité de service : latence, débit, gigue et fiabilité perçus par les utilisateurs.",
+        "en": "Quality of service: latency, throughput, jitter and reliability as experienced by users."
+      }
+    },
+    {
+      "terme": {
+        "fr": "Phishing",
+        "en": "Phishing"
+      },
+      "definition": {
+        "fr": "Hameçonnage : faux message imitant un tiers de confiance pour voler des informations.",
+        "en": "Fake message imitating a trusted party to steal information."
+      }
+    }
+  ],
+  "conseils_titre": {
+    "fr": "10 réflexes pour se protéger",
+    "en": "10 habits to stay safe"
+  },
+  "conseils": [
+    {
+      "titre": {
+        "fr": "Un mot de passe long et unique par compte",
+        "en": "A long, unique password for each account"
+      },
+      "texte": {
+        "fr": "Préférez une phrase de passe et un gestionnaire de mots de passe.",
+        "en": "Prefer a passphrase and a password manager."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Activer la double authentification",
+        "en": "Turn on two-factor authentication"
+      },
+      "texte": {
+        "fr": "Elle protège même si votre mot de passe fuit.",
+        "en": "It protects you even if your password leaks."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Faire les mises à jour",
+        "en": "Install updates"
+      },
+      "texte": {
+        "fr": "Elles corrigent des failles que les attaquants exploitent.",
+        "en": "They fix flaws that attackers exploit."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Se méfier des messages inattendus",
+        "en": "Be wary of unexpected messages"
+      },
+      "texte": {
+        "fr": "Vérifiez l’expéditeur avant de cliquer ou de répondre.",
+        "en": "Check the sender before clicking or replying."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Vérifier les liens et les pièces jointes",
+        "en": "Check links and attachments"
+      },
+      "texte": {
+        "fr": "Survolez un lien pour voir où il mène ; ouvrez peu de fichiers inconnus.",
+        "en": "Hover over a link to see where it leads; open few unknown files."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Sauvegarder régulièrement",
+        "en": "Back up regularly"
+      },
+      "texte": {
+        "fr": "Gardez au moins une copie hors de l’ordinateur (clé, disque, nuage).",
+        "en": "Keep at least one copy off the computer (drive, disk, cloud)."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Prudence sur le Wi-Fi public",
+        "en": "Be careful on public Wi-Fi"
+      },
+      "texte": {
+        "fr": "Évitez les opérations sensibles, ou utilisez un VPN de confiance.",
+        "en": "Avoid sensitive operations or use a trusted VPN."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Verrouiller ses appareils",
+        "en": "Lock your devices"
+      },
+      "texte": {
+        "fr": "Code, empreinte ou schéma : un téléphone perdu ne doit pas être ouvert.",
+        "en": "PIN, fingerprint or pattern: a lost phone should not open."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Limiter les permissions des applications",
+        "en": "Limit app permissions"
+      },
+      "texte": {
+        "fr": "Une lampe de poche n’a pas besoin de vos contacts.",
+        "en": "A flashlight app does not need your contacts."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Protéger ses informations personnelles",
+        "en": "Protect your personal information"
+      },
+      "texte": {
+        "fr": "Réfléchissez avant de publier ; réglez la confidentialité de vos comptes.",
+        "en": "Think before posting; set your accounts’ privacy options."
+      }
+    }
+  ],
+  "article": {
+    "surtitre": {
+      "fr": "Vulgarisation",
+      "en": "In plain words"
+    },
+    "titre": {
+      "fr": "Comment repérer une attaque sur un réseau moderne ?",
+      "en": "How do you spot an attack on a modern network?"
+    },
+    "paragraphes": [
+      {
+        "fr": "Imaginez une grande avenue. Un jour, des milliers de faux visiteurs s’y présentent en même temps devant un magasin : les vrais clients ne peuvent plus entrer. C’est le principe d’une attaque DDoS : saturer un service pour le rendre inaccessible.",
+        "en": "Imagine a busy avenue. One day, thousands of fake visitors show up at a shop at the same time and real customers can no longer get in. That is the principle of a DDoS attack: overwhelming a service to make it unreachable."
+      },
+      {
+        "fr": "Dans un réseau « programmable » (SDN), un chef d’orchestre appelé contrôleur décide où envoyer chaque flux de données. C’est très pratique, mais c’est aussi un point sensible : si le contrôleur est submergé, tout le réseau en souffre.",
+        "en": "In a “programmable” network (SDN), a conductor called the controller decides where each data flow goes. It is very convenient, but also a sensitive point: if the controller is overwhelmed, the whole network suffers."
+      },
+      {
+        "fr": "Pour repérer une attaque, on peut mesurer la variété du trafic, ce qu’on appelle l’entropie. Quand des milliers de machines visent la même cible, le trafic devient soudain très uniforme et cette mesure change brutalement. Un modèle d’intelligence artificielle apprend ensuite à distinguer un pic normal d’une vraie attaque.",
+        "en": "To spot an attack, we can measure the variety of traffic, known as entropy. When thousands of machines target the same victim, traffic suddenly becomes very uniform and this measure changes sharply. An artificial-intelligence model then learns to tell a normal spike from a real attack."
+      },
+      {
+        "fr": "Enfin, l’apprentissage fédéré permet à plusieurs réseaux de s’entraîner ensemble sans mettre leurs données en commun : chacun garde ses informations, et tous profitent de ce qui a été appris. C’est l’un des axes de mes recherches.",
+        "en": "Finally, federated learning lets several networks train together without pooling their data: each keeps its own information, and everyone benefits from what was learned. This is one of my research areas."
+      }
+    ]
+  }
+}

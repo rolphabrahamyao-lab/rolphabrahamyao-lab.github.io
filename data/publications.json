@@ -1,0 +1,90 @@
+{
+  "entete": {
+    "surtitre": {
+      "fr": "Contributions scientifiques",
+      "en": "Scientific contributions"
+    },
+    "titre": {
+      "fr": "Publications sélectionnées",
+      "en": "Selected publications"
+    },
+    "intro": {
+      "fr": "Sélection de travaux publiés dans des conférences et revues internationales, accessibles directement par leur DOI.",
+      "en": "A selection of work published in international conferences and journals, directly accessible through its DOI."
+    }
+  },
+  "publications": [
+    {
+      "annee": "2026",
+      "titre": "Detecting DDoS Attacks in SDN Networks Using Federated Learning with Deep Neural Networks",
+      "auteurs": "YAO Rolph Abraham et al.",
+      "revue": "2026 29th Conference on Innovation in Clouds, Internet and Networks (ICIN)",
+      "resume": {
+        "fr": "Détection des attaques DDoS dans les réseaux SDN par apprentissage fédéré associé à des réseaux de neurones profonds, sans centralisation des données brutes.",
+        "en": "DDoS attack detection in SDN using federated learning combined with deep neural networks, without centralizing raw data."
+      },
+      "doi": "10.1109/ICIN69025.2026.11481850",
+      "lien": ""
+    },
+    {
+      "annee": "2025",
+      "titre": "Improving SDN security against DDoS attacks with the XGBoost-DNN hybrid model",
+      "auteurs": "YAO Rolph Abraham et al.",
+      "revue": "2025 5th International Conference on Electrical, Computer and Energy Technologies (ICECET)",
+      "resume": {
+        "fr": "Évaluation d'un modèle hybride XGBoost–DNN pour la détection des attaques DDoS dans un environnement SDN.",
+        "en": "Evaluation of a hybrid XGBoost–DNN model for detecting DDoS attacks in SDN."
+      },
+      "doi": "10.1109/ICECET63943.2025.11472272",
+      "lien": ""
+    },
+    {
+      "annee": "2025",
+      "titre": "Performance Analysis of Floodlight, ONOS, OpenDaylight and Ryu Controllers in Software-Defined Network",
+      "auteurs": "YAO Rolph Abraham et al.",
+      "revue": "Lecture Notes in Networks and Systems",
+      "resume": {
+        "fr": "Comparaison expérimentale des performances de plusieurs contrôleurs SDN, dont ONOS, Floodlight, OpenDaylight et Ryu.",
+        "en": "Experimental comparison of performance across SDN controllers including ONOS, Floodlight, OpenDaylight and Ryu."
+      },
+      "doi": "10.1007/978-981-96-6938-7_5",
+      "lien": ""
+    },
+    {
+      "annee": "2025",
+      "titre": "Deep Learning approach for optimized DDoS detection in SDN",
+      "auteurs": "YAO Rolph Abraham et al.",
+      "revue": "2025 IEEE World AI IoT Congress (AIIoT)",
+      "resume": {
+        "fr": "Étude comparative de modèles CNN, DNN, LSTM, GRU et RNN pour la détection des attaques DDoS.",
+        "en": "Comparative study of CNN, DNN, LSTM, GRU and RNN models for DDoS attack detection."
+      },
+      "doi": "10.1109/AIIoT65859.2025.11105297",
+      "lien": ""
+    },
+    {
+      "annee": "2025",
+      "titre": "Optimizing DDoS attack detection in SDN using machine learning",
+      "auteurs": "YAO Rolph Abraham et al.",
+      "revue": "2025 5th Intelligent Cybersecurity Conference (ICSC)",
+      "resume": {
+        "fr": "Modèles de machine learning appliqués à la détection DDoS dans des réseaux SDN avec le contrôleur Ryu.",
+        "en": "Machine-learning-based DDoS attack detection in SDN using the Ryu controller."
+      },
+      "doi": "10.1109/ICSC65596.2025.11139942",
+      "lien": ""
+    },
+    {
+      "annee": "2024",
+      "titre": "Performance analysis of SDN controllers in various network topologies",
+      "auteurs": "YAO Rolph Abraham et al.",
+      "revue": "Sciences des Structures et de la Matière",
+      "resume": {
+        "fr": "Comparaison des performances de contrôleurs SDN selon différentes topologies et métriques de réseau.",
+        "en": "Comparison of SDN controller performance across network topologies and metrics."
+      },
+      "doi": "10.70974/mat08224032",
+      "lien": ""
+    }
+  ]
+}

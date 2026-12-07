@@ -1,0 +1,121 @@
+{
+  "entete": {
+    "surtitre": {
+      "fr": "Expertise scientifique",
+      "en": "Scientific expertise"
+    },
+    "titre": {
+      "fr": "Axes de recherche",
+      "en": "Research interests"
+    },
+    "intro": {
+      "fr": "Des approches expérimentales et fondées sur les données pour renforcer la sécurité et les performances des infrastructures réseau.",
+      "en": "Experimental and data-driven approaches to improve the security and performance of network infrastructures."
+    }
+  },
+  "problematique": {
+    "fr": "Les réseaux programmables (SDN) centralisent le contrôle dans un contrôleur : un atout pour l’agilité, mais aussi une cible privilégiée des attaques par déni de service distribué (DDoS). Mes travaux visent à détecter ces attaques tôt et avec précision, et à permettre aux contrôleurs d’apprendre ensemble sans partager leurs données brutes.",
+    "en": "Software-defined networks (SDN) centralize control in a controller: an asset for agility, but also a prime target for distributed denial-of-service (DDoS) attacks. My work aims to detect these attacks early and accurately, and to let controllers learn together without sharing raw data."
+  },
+  "axes": [
+    {
+      "code": "01 / SDN",
+      "titre": {
+        "fr": "Sécurité SDN & détection DDoS",
+        "en": "SDN security & DDoS detection"
+      },
+      "texte": {
+        "fr": "Détection d’attaques DDoS combinant entropie, apprentissage automatique et architectures hybrides, pour gagner en précision et en réactivité face aux attaques.",
+        "en": "DDoS detection combining entropy, machine learning and hybrid architectures to improve accuracy and responsiveness against attacks."
+      },
+      "outils": [
+        "Entropie | Entropy",
+        "XGBoost–DNN",
+        "CNN · LSTM · GRU",
+        "Mininet · Ryu"
+      ],
+      "publications": "ICECET 2025 · AIIoT 2025 · ICSC 2025"
+    },
+    {
+      "code": "02 / FL",
+      "titre": {
+        "fr": "Apprentissage fédéré & détection d’intrusions",
+        "en": "Federated learning & intrusion detection"
+      },
+      "texte": {
+        "fr": "Collaboration entre contrôleurs et nœuds sans centraliser les données brutes : une détection partagée, avec une meilleure maîtrise des données.",
+        "en": "Cooperation across controllers and nodes without centralizing raw data: shared detection with better control over data."
+      },
+      "outils": [
+        "Federated Learning",
+        "DNN",
+        "Confidentialité des données | Data privacy"
+      ],
+      "publications": "ICIN 2026"
+    },
+    {
+      "code": "03 / QoS",
+      "titre": {
+        "fr": "Optimisation & qualité de service",
+        "en": "Optimization & quality of service"
+      },
+      "texte": {
+        "fr": "Analyse et comparaison des performances des contrôleurs SDN (latence, débit, gigue, fiabilité) selon différentes topologies.",
+        "en": "Analysis and comparison of SDN controller performance (latency, throughput, jitter, reliability) across topologies."
+      },
+      "outils": [
+        "Floodlight",
+        "ONOS",
+        "OpenDaylight",
+        "Ryu"
+      ],
+      "publications": "LNNS 2025 · SSM 2024"
+    }
+  ],
+  "demarche_titre": {
+    "fr": "Démarche expérimentale",
+    "en": "Experimental approach"
+  },
+  "demarche": [
+    {
+      "titre": {
+        "fr": "Modéliser",
+        "en": "Model"
+      },
+      "texte": {
+        "fr": "Des topologies réseau et des scénarios d’attaque sont émulés sous Mininet, avec le contrôleur Ryu.",
+        "en": "Network topologies and attack scenarios are emulated in Mininet with the Ryu controller."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Mesurer",
+        "en": "Measure"
+      },
+      "texte": {
+        "fr": "Collecte d’indicateurs de trafic (entropie, statistiques de flux) pour caractériser le comportement normal et les attaques.",
+        "en": "Collection of traffic indicators (entropy, flow statistics) to characterize normal behavior and attacks."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Apprendre",
+        "en": "Learn"
+      },
+      "texte": {
+        "fr": "Entraînement et comparaison de modèles de machine learning et de deep learning : XGBoost, DNN, CNN, LSTM, GRU.",
+        "en": "Training and comparison of machine-learning and deep-learning models: XGBoost, DNN, CNN, LSTM, GRU."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Évaluer",
+        "en": "Evaluate"
+      },
+      "texte": {
+        "fr": "Évaluation de la précision, de la réactivité et de l’impact sur les performances du réseau.",
+        "en": "Evaluation of accuracy, responsiveness and impact on network performance."
+      }
+    }
+  ]
+}

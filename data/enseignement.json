@@ -1,0 +1,152 @@
+{
+  "entete": {
+    "surtitre": {
+      "fr": "Transmission des savoirs",
+      "en": "Sharing knowledge"
+    },
+    "titre": {
+      "fr": "Enseignement & pédagogie",
+      "en": "Teaching & pedagogy"
+    },
+    "intro": {
+      "fr": "Cours, travaux pratiques et apprentissages par la simulation et l’expérimentation.",
+      "en": "Courses, practical exercises and learning through simulation and experimentation."
+    }
+  },
+  "postes": [
+    {
+      "niveau": {
+        "fr": "Enseignement secondaire technique",
+        "en": "Technical secondary education"
+      },
+      "etablissement": {
+        "fr": "Lycée Technique de Koudougou",
+        "en": "Lycée Technique de Koudougou"
+      },
+      "fonction": {
+        "fr": "Professeur certifié d’électronique · depuis 2019",
+        "en": "Certified electronics teacher · since 2019"
+      },
+      "texte": {
+        "fr": "Électronique analogique, mesures et travaux pratiques, pour former des élèves à la démarche technique et expérimentale.",
+        "en": "Analog electronics, measurements and lab work, training students in technical and experimental methods."
+      },
+      "matieres": [
+        "Électronique analogique | Analog electronics",
+        "Mesures | Measurements",
+        "TP | Labs"
+      ]
+    },
+    {
+      "niveau": {
+        "fr": "Enseignement supérieur",
+        "en": "Higher education"
+      },
+      "etablissement": {
+        "fr": "Université Privée Catholique Saint Joseph",
+        "en": "Université Privée Catholique Saint Joseph"
+      },
+      "fonction": {
+        "fr": "Enseignant vacataire · depuis 2022",
+        "en": "Part-time lecturer · since 2022"
+      },
+      "texte": {
+        "fr": "Réseaux, cybersécurité, programmation Python et outils d’intelligence artificielle, en lien avec mes travaux de recherche.",
+        "en": "Networking, cybersecurity, Python programming and AI tools, closely linked to my research."
+      },
+      "matieres": [
+        "Réseaux | Networking",
+        "Cybersécurité | Cybersecurity",
+        "Python",
+        "IA | AI"
+      ]
+    }
+  ],
+  "demarche_titre": {
+    "fr": "Ma démarche pédagogique",
+    "en": "My teaching approach"
+  },
+  "demarche": [
+    {
+      "titre": {
+        "fr": "Du concret à l’abstrait",
+        "en": "From concrete to abstract"
+      },
+      "texte": {
+        "fr": "Chaque notion part d’un cas réel ou d’une manipulation, avant d’être formalisée.",
+        "en": "Each concept starts from a real case or a hands-on task before being formalized."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Simulation & expérimentation",
+        "en": "Simulation & experimentation"
+      },
+      "texte": {
+        "fr": "Mininet, Ryu, notebooks Jupyter et logiciels de simulation pour s’exercer sans risque et recommencer.",
+        "en": "Mininet, Ryu, Jupyter notebooks and simulation software to practice safely and try again."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Apprentissage par projet",
+        "en": "Project-based learning"
+      },
+      "texte": {
+        "fr": "Mini-projets et mises en situation qui donnent du sens aux savoirs et développent l’autonomie.",
+        "en": "Mini-projects and real-life scenarios that give meaning to knowledge and build autonomy."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Pédagogie adaptée aux adultes",
+        "en": "Adult-learning approach"
+      },
+      "texte": {
+        "fr": "Formation en andragogie : prise en compte de l’expérience et des objectifs des apprenants.",
+        "en": "Training in andragogy: taking learners’ experience and goals into account."
+      }
+    }
+  ],
+  "domaines_titre": {
+    "fr": "Domaines d’enseignement",
+    "en": "Teaching areas"
+  },
+  "domaines": [
+    {
+      "fr": "Réseaux informatiques et infrastructures physiques",
+      "en": "Computer networking and physical infrastructure"
+    },
+    {
+      "fr": "Cybersécurité et sécurité informatique",
+      "en": "Cybersecurity and information security"
+    },
+    {
+      "fr": "Programmation Python et outils d’IA",
+      "en": "Python programming and AI tools"
+    },
+    {
+      "fr": "Réseaux SDN et contrôleurs",
+      "en": "SDN and network controllers"
+    },
+    {
+      "fr": "Électronique analogique et mesures",
+      "en": "Analog electronics and measurements"
+    }
+  ],
+  "outils_titre": {
+    "fr": "Outils pédagogiques",
+    "en": "Teaching tools"
+  },
+  "outils_texte": {
+    "fr": "Cours structurés, travaux pratiques, simulation et mises en situation. Des outils tels que Mininet, Ryu, notebooks Jupyter et environnements de simulation relient théorie et pratique.",
+    "en": "Structured lessons, labs, simulation and real-world exercises. Tools such as Mininet, Ryu, Jupyter notebooks and simulation environments connect theory with practice."
+  },
+  "outils": [
+    "TP | Labs",
+    "Mininet",
+    "Ryu",
+    "Jupyter",
+    "Wireshark"
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "entete": {
+    "surtitre": {
+      "fr": "Interventions professionnelles",
+      "en": "Professional services"
+    },
+    "titre": {
+      "fr": "Formations & domaines d’intervention",
+      "en": "Training & areas of intervention"
+    },
+    "intro": {
+      "fr": "Thématiques pouvant servir de base à des ateliers, formations courtes ou collaborations. Les dates et modalités sont à confirmer directement.",
+      "en": "Topics that can form the basis of workshops, short courses or collaborations. Dates and formats are to be confirmed directly."
+    }
+  },
+  "formations": [
+    {
+      "titre": {
+        "fr": "Cybersécurité appliquée",
+        "en": "Applied cybersecurity"
+      },
+      "texte": {
+        "fr": "Comprendre les principales menaces et adopter les bons réflexes pour protéger postes, comptes et réseaux.",
+        "en": "Understand the main threats and adopt good habits to protect workstations, accounts and networks."
+      },
+      "public": {
+        "fr": "Étudiants, enseignants, personnels et professionnels non spécialistes.",
+        "en": "Students, teachers, staff and non-specialist professionals."
+      },
+      "contenus": [
+        {
+          "fr": "Panorama des menaces : phishing, malwares, DDoS",
+          "en": "Threat landscape: phishing, malware, DDoS"
+        },
+        {
+          "fr": "Sécurité des postes, des comptes et des mots de passe",
+          "en": "Workstation, account and password security"
+        },
+        {
+          "fr": "Analyse du trafic avec Wireshark",
+          "en": "Traffic analysis with Wireshark"
+        },
+        {
+          "fr": "Découverte du réseau avec Nmap",
+          "en": "Network discovery with Nmap"
+        },
+        {
+          "fr": "Bonnes pratiques et sensibilisation",
+          "en": "Best practices and awareness"
+        }
+      ],
+      "sujet_courriel": "Demande de formation - Cybersécurité"
+    },
+    {
+      "titre": {
+        "fr": "Python & intelligence artificielle",
+        "en": "Python & artificial intelligence"
+      },
+      "texte": {
+        "fr": "Prendre en main Python et les bases du machine learning à travers des projets pratiques.",
+        "en": "Get started with Python and machine-learning fundamentals through hands-on projects."
+      },
+      "public": {
+        "fr": "Étudiants, enseignants et professionnels souhaitant s’initier.",
+        "en": "Students, teachers and professionals who want to get started."
+      },
+      "contenus": [
+        {
+          "fr": "Bases de la programmation Python",
+          "en": "Python programming basics"
+        },
+        {
+          "fr": "Manipulation et analyse de données",
+          "en": "Data handling and analysis"
+        },
+        {
+          "fr": "Principes du machine learning : classification, évaluation",
+          "en": "Machine-learning principles: classification, evaluation"
+        },
+        {
+          "fr": "Mini-projet sur un jeu de données",
+          "en": "Mini-project on a dataset"
+        },
+        {
+          "fr": "Usage responsable des outils d’IA",
+          "en": "Responsible use of AI tools"
+        }
+      ],
+      "sujet_courriel": "Demande de formation - Python et IA"
+    },
+    {
+      "titre": {
+        "fr": "Réseaux & ingénierie pédagogique",
+        "en": "Networking & instructional design"
+      },
+      "texte": {
+        "fr": "Maîtriser les infrastructures réseau et concevoir des activités pédagogiques fondées sur la simulation.",
+        "en": "Master network infrastructure and design learning activities built on simulation."
+      },
+      "public": {
+        "fr": "Enseignants, formateurs, ingénieurs et responsables de programmes.",
+        "en": "Teachers, trainers, engineers and program managers."
+      },
+      "contenus": [
+        {
+          "fr": "Architecture réseau et infrastructures physiques",
+          "en": "Network architecture and physical infrastructure"
+        },
+        {
+          "fr": "SDN et contrôleurs (Ryu, ONOS…)",
+          "en": "SDN and controllers (Ryu, ONOS…)"
+        },
+        {
+          "fr": "Émulation de réseaux avec Mininet",
+          "en": "Network emulation with Mininet"
+        },
+        {
+          "fr": "Objectifs, activités et évaluation pédagogiques",
+          "en": "Learning objectives, activities and assessment"
+        },
+        {
+          "fr": "Intégrer la simulation dans ses cours",
+          "en": "Integrating simulation into your courses"
+        }
+      ],
+      "sujet_courriel": "Demande de formation - Réseaux et pédagogie"
+    }
+  ],
+  "deroulement_titre": {
+    "fr": "Comment se déroule une intervention",
+    "en": "How an engagement works"
+  },
+  "deroulement": [
+    {
+      "titre": {
+        "fr": "Échanger",
+        "en": "Discuss"
+      },
+      "texte": {
+        "fr": "Un premier échange pour cerner votre public, vos objectifs et vos contraintes.",
+        "en": "A first conversation to understand your audience, goals and constraints."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Concevoir",
+        "en": "Design"
+      },
+      "texte": {
+        "fr": "Un programme adapté, avec le niveau, la durée et le format qui conviennent (présentiel ou à distance).",
+        "en": "A tailored program with the right level, duration and format (in person or remote)."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Animer",
+        "en": "Deliver"
+      },
+      "texte": {
+        "fr": "Des séances pratiques, des supports et un suivi pour ancrer les acquis.",
+        "en": "Hands-on sessions, materials and follow-up to consolidate learning."
+      }
+    }
+  ]
+}

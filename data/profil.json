@@ -1,0 +1,161 @@
+{
+  "entete": {
+    "surtitre": {
+      "fr": "Profil",
+      "en": "Profile"
+    },
+    "titre": {
+      "fr": "À propos & parcours",
+      "en": "About & background"
+    },
+    "intro": {
+      "fr": "Un parcours à l'intersection de la cybersécurité, de l'intelligence artificielle, des réseaux et de la pédagogie universitaire.",
+      "en": "A background bridging cybersecurity, artificial intelligence, computer networks and university pedagogy."
+    }
+  },
+  "diplomes": [
+    {
+      "titre": {
+        "fr": "Doctorat en informatique",
+        "en": "PhD in Computer Science"
+      },
+      "detail": {
+        "fr": "Université Joseph KI-ZERBO · LAMI. Thèse consacrée à la détection et à la classification d'attaques DDoS dans les réseaux SDN par approches hybrides et fédérées.",
+        "en": "Joseph KI-ZERBO University · LAMI. Thesis on DDoS attack detection and classification in SDN using hybrid and federated approaches."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Master en andragogie — formation en cours",
+        "en": "Master’s in Adult Education — ongoing"
+      },
+      "detail": {
+        "fr": "École normale supérieure de Koudougou · Travaux sur l'intégration des logiciels de simulation dans la formation en génie électrique.",
+        "en": "École normale supérieure de Koudougou · Research on simulation software in electrical engineering education."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Master en sécurité informatique",
+        "en": "Master’s in Information Security"
+      },
+      "detail": {
+        "fr": "Université Joseph KI-ZERBO / IBAM · Virtualisation des réseaux : étude de cas du réseau de l'Université Norbert ZONGO.",
+        "en": "Joseph KI-ZERBO University / IBAM · Network virtualization: a case study at Norbert ZONGO University."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Licence en informatique industrielle",
+        "en": "Bachelor’s in Industrial Computer Science"
+      },
+      "detail": {
+        "fr": "Institut CERCO Burkina",
+        "en": "Institut CERCO Burkina"
+      }
+    }
+  ],
+  "experiences": [
+    {
+      "titre": {
+        "fr": "Professeur certifié d'électronique · depuis 2019",
+        "en": "Certified electronics teacher · since 2019"
+      },
+      "detail": {
+        "fr": "Lycée Technique de Koudougou · Enseignement secondaire technique.",
+        "en": "Lycée Technique de Koudougou · Technical secondary education."
+      }
+    },
+    {
+      "titre": {
+        "fr": "Enseignant vacataire · depuis 2022",
+        "en": "Part-time lecturer · since 2022"
+      },
+      "detail": {
+        "fr": "Université Privée Catholique Saint Joseph · Enseignement supérieur en informatique et réseaux.",
+        "en": "Université Privée Catholique Saint Joseph · Higher education in computing and networking."
+      }
+    }
+  ],
+  "certifications": [
+    {
+      "titre": {
+        "fr": "Project Management Professional (PMP)®",
+        "en": "Project Management Professional (PMP)®"
+      },
+      "detail": {
+        "fr": "Certification en management de projets délivrée par le Project Management Institute (PMI), 2026.",
+        "en": "Project management certification awarded by the Project Management Institute (PMI), 2026."
+      },
+      "lien": ""
+    },
+    {
+      "titre": {
+        "fr": "Certificat d'Aptitude au Professorat de l'Enseignement Technique (CAPET)",
+        "en": "Teaching Aptitude Certificate for Technical Education (CAPET)"
+      },
+      "detail": {
+        "fr": "Certification professionnelle pour l'enseignement dans les établissements techniques.",
+        "en": "Professional certification for teaching in technical institutions."
+      },
+      "lien": ""
+    },
+    {
+      "titre": {
+        "fr": "Certificat d'Aptitude à l'Enseignement Technique (CAET)",
+        "en": "Technical Education Aptitude Certificate (CAET)"
+      },
+      "detail": {
+        "fr": "Certification professionnelle d'aptitude à l'enseignement technique.",
+        "en": "Professional certification of aptitude for technical education."
+      },
+      "lien": ""
+    }
+  ],
+  "expertises": [
+    "Réseaux SDN | SDN networking",
+    "Cybersécurité | Cybersecurity",
+    "Détection d'intrusions | Intrusion detection",
+    "Machine & Deep Learning",
+    "Apprentissage fédéré | Federated learning",
+    "Ingénierie pédagogique | Instructional design",
+    "Gestion de projets | Project management"
+  ],
+  "parcours": [
+    {
+      "annee": "2019",
+      "texte": {
+        "fr": "Professeur certifié d’électronique au Lycée Technique de Koudougou.",
+        "en": "Certified electronics teacher at Lycée Technique de Koudougou."
+      }
+    },
+    {
+      "annee": "2022",
+      "texte": {
+        "fr": "Enseignant vacataire à l’Université Privée Catholique Saint Joseph.",
+        "en": "Part-time lecturer at Université Privée Catholique Saint Joseph."
+      }
+    },
+    {
+      "annee": "2024",
+      "texte": {
+        "fr": "Publication sur les performances des contrôleurs SDN selon les topologies.",
+        "en": "Publication on SDN controller performance across topologies."
+      }
+    },
+    {
+      "annee": "2025",
+      "texte": {
+        "fr": "Quatre publications : détection DDoS (ICSC, AIIoT, ICECET) et comparaison de contrôleurs SDN.",
+        "en": "Four publications: DDoS detection (ICSC, AIIoT, ICECET) and SDN controller comparison."
+      }
+    },
+    {
+      "annee": "2026",
+      "texte": {
+        "fr": "Doctorat en informatique (Université Joseph KI-ZERBO), publication à ICIN et certification PMP.",
+        "en": "PhD in Computer Science (Joseph KI-ZERBO University), ICIN publication and PMP certification."
+      }
+    }
+  ]
+}
