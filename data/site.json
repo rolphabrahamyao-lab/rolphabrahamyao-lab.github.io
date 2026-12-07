@@ -22,13 +22,6 @@
     "fr": "Mes recherches partent d’une question concrète : comment un réseau programmable (SDN) peut-il reconnaître une attaque DDoS à temps, et apprendre avec d’autres réseaux sans exposer leurs données ? J’y réponds par l’expérimentation, en combinant entropie, modèles hybrides et apprentissage fédéré. Enseignant au lycée technique comme à l’université, je relie la recherche, la salle de classe et le terrain.",
     "en": "My research starts from a concrete question: how can a programmable network (SDN) recognise a DDoS attack in time, and learn alongside other networks without exposing their data? I answer it through experimentation, combining entropy, hybrid models and federated learning. Teaching in both technical secondary school and university, I connect research, the classroom and real-world practice."
   },
-  "mots_cles": [
-    "Software-Defined Networking",
-    "DDoS Detection",
-    "Machine Learning",
-    "Federated Learning",
-    "Pédagogie & formation | Pedagogy & training"
-  ],
   "affiliation": {
     "fr": "Université Joseph KI-ZERBO\nLaboratoire de Mathématiques et Informatique (LAMI)\nOuagadougou · Burkina Faso",
     "en": "Joseph KI-ZERBO University\nMathematics and Computer Science Laboratory (LAMI)\nOuagadougou · Burkina Faso"
@@ -44,22 +37,22 @@
     {
       "valeur": "06",
       "libelle": {
-        "fr": "Publications sélectionnées",
-        "en": "Selected publications"
+        "fr": "Publications internationales",
+        "en": "International publications"
       }
     },
     {
-      "valeur": "03",
+      "valeur": "2019",
       "libelle": {
-        "fr": "Axes de recherche",
-        "en": "Research areas"
+        "fr": "Enseignant depuis",
+        "en": "Teaching since"
       }
     },
     {
-      "valeur": "SDN · IA",
+      "valeur": "PMP®",
       "libelle": {
-        "fr": "Expertises principales",
-        "en": "Core expertise"
+        "fr": "Certifié en gestion de projet",
+        "en": "Certified project manager"
       }
     }
   ],

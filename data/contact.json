@@ -9,8 +9,8 @@
       "en": "Let’s work together"
     },
     "intro": {
-      "fr": "Quatre façons de collaborer, selon votre besoin.",
-      "en": "Four ways to collaborate, depending on your needs."
+      "fr": "Trois façons de collaborer. Pour une formation ou un atelier, voir la rubrique Formations.",
+      "en": "Three ways to work together. For training or workshops, see the Training section."
     }
   },
   "collaborations": [
@@ -38,17 +38,6 @@
     },
     {
       "titre": {
-        "fr": "Formations & ateliers",
-        "en": "Training & workshops"
-      },
-      "texte": {
-        "fr": "Cybersécurité appliquée, Python et IA, réseaux et ingénierie pédagogique, adaptés à votre public.",
-        "en": "Applied cybersecurity, Python and AI, networking and instructional design, tailored to your audience."
-      },
-      "sujet_courriel": "Demande de formation"
-    },
-    {
-      "titre": {
         "fr": "Expertise réseaux & cybersécurité",
         "en": "Network & cybersecurity expertise"
       },
@@ -61,16 +50,16 @@
   ],
   "bandeau": {
     "surtitre": {
-      "fr": "Collaboration & opportunités",
-      "en": "Collaboration & opportunities"
+      "fr": "Contact",
+      "en": "Contact"
     },
     "titre": {
       "fr": "Échangeons sur vos projets.",
       "en": "Let’s discuss your project."
     },
     "texte": {
-      "fr": "Pour une collaboration scientifique, un enseignement, une intervention ou une mission de formation, vous pouvez me contacter directement par courriel.",
-      "en": "For research collaboration, teaching, speaking or training engagements, please contact me by email."
+      "fr": "Le plus simple est de m’écrire par courriel ou d’utiliser le formulaire.",
+      "en": "The easiest way is to email me or use the form."
     }
   },
   "formulaire_titre": {

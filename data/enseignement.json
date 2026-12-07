@@ -1,16 +1,16 @@
 {
   "entete": {
     "surtitre": {
-      "fr": "Transmission des savoirs",
-      "en": "Sharing knowledge"
+      "fr": "Enseignement",
+      "en": "Teaching"
     },
     "titre": {
-      "fr": "Enseignement & pédagogie",
-      "en": "Teaching & pedagogy"
+      "fr": "Enseignement & encadrement",
+      "en": "Teaching & supervision"
     },
     "intro": {
-      "fr": "Cours, travaux pratiques et apprentissages par la simulation et l’expérimentation.",
-      "en": "Courses, practical exercises and learning through simulation and experimentation."
+      "fr": "Du lycée technique à l’université : des cours ancrés dans la pratique, la simulation et le projet.",
+      "en": "From technical high school to university: teaching rooted in practice, simulation and projects."
     }
   },
   "postes": [
@@ -62,6 +62,26 @@
       ]
     }
   ],
+  "encadrement": {
+    "titre": {
+      "fr": "Encadrement",
+      "en": "Supervision"
+    },
+    "points": [
+      {
+        "fr": "Encadrement de mémoires et de projets en informatique, réseaux et cybersécurité.",
+        "en": "Supervision of theses and projects in computing, networking and cybersecurity."
+      },
+      {
+        "fr": "Accompagnement des étudiants sur la détection d’intrusions et la sécurité des réseaux programmables.",
+        "en": "Guiding students on intrusion detection and programmable network security."
+      },
+      {
+        "fr": "Travaux à l’interface de l’intelligence artificielle et de l’éducation.",
+        "en": "Work at the intersection of artificial intelligence and education."
+      }
+    ]
+  },
   "demarche_titre": {
     "fr": "Ma démarche pédagogique",
     "en": "My teaching approach"
@@ -107,46 +127,5 @@
         "en": "Training in andragogy: taking learners’ experience and goals into account."
       }
     }
-  ],
-  "domaines_titre": {
-    "fr": "Domaines d’enseignement",
-    "en": "Teaching areas"
-  },
-  "domaines": [
-    {
-      "fr": "Réseaux informatiques et infrastructures physiques",
-      "en": "Computer networking and physical infrastructure"
-    },
-    {
-      "fr": "Cybersécurité et sécurité informatique",
-      "en": "Cybersecurity and information security"
-    },
-    {
-      "fr": "Programmation Python et outils d’IA",
-      "en": "Python programming and AI tools"
-    },
-    {
-      "fr": "Réseaux SDN et contrôleurs",
-      "en": "SDN and network controllers"
-    },
-    {
-      "fr": "Électronique analogique et mesures",
-      "en": "Analog electronics and measurements"
-    }
-  ],
-  "outils_titre": {
-    "fr": "Outils pédagogiques",
-    "en": "Teaching tools"
-  },
-  "outils_texte": {
-    "fr": "Cours structurés, travaux pratiques, simulation et mises en situation. Des outils tels que Mininet, Ryu, notebooks Jupyter et environnements de simulation relient théorie et pratique.",
-    "en": "Structured lessons, labs, simulation and real-world exercises. Tools such as Mininet, Ryu, Jupyter notebooks and simulation environments connect theory with practice."
-  },
-  "outils": [
-    "TP | Labs",
-    "Mininet",
-    "Ryu",
-    "Jupyter",
-    "Wireshark"
   ]
 }

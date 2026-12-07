@@ -5,12 +5,12 @@
       "en": "Profile"
     },
     "titre": {
-      "fr": "À propos & parcours",
-      "en": "About & background"
+      "fr": "À propos",
+      "en": "About"
     },
     "intro": {
-      "fr": "Un parcours à l'intersection de la cybersécurité, de l'intelligence artificielle, des réseaux et de la pédagogie universitaire.",
-      "en": "A background bridging cybersecurity, artificial intelligence, computer networks and university pedagogy."
+      "fr": "Formation, certifications et compétences : un parcours entre cybersécurité, intelligence artificielle et pédagogie.",
+      "en": "Education, certifications and skills: a path bridging cybersecurity, artificial intelligence and teaching."
     }
   },
   "diplomes": [
@@ -64,7 +64,8 @@
       "detail": {
         "fr": "Certification en management de projets délivrée par le Project Management Institute (PMI), 2026.",
         "en": "Project management certification awarded by the Project Management Institute (PMI), 2026."
-      }
+      },
+      "lien": ""
     },
     {
       "titre": {
@@ -74,7 +75,8 @@
       "detail": {
         "fr": "Certification professionnelle pour l'enseignement dans les établissements techniques.",
         "en": "Professional certification for teaching in technical institutions."
-      }
+      },
+      "lien": ""
     },
     {
       "titre": {
@@ -84,7 +86,8 @@
       "detail": {
         "fr": "Certification professionnelle d'aptitude à l'enseignement technique.",
         "en": "Professional certification of aptitude for technical education."
-      }
+      },
+      "lien": ""
     }
   ],
   "expertises": [
@@ -95,42 +98,5 @@
     "Apprentissage fédéré | Federated learning",
     "Ingénierie pédagogique | Instructional design",
     "Gestion de projets | Project management"
-  ],
-  "parcours": [
-    {
-      "annee": "2019",
-      "texte": {
-        "fr": "Professeur certifié d’électronique au Lycée Technique de Koudougou.",
-        "en": "Certified electronics teacher at Lycée Technique de Koudougou."
-      }
-    },
-    {
-      "annee": "2022",
-      "texte": {
-        "fr": "Enseignant vacataire à l’Université Privée Catholique Saint Joseph.",
-        "en": "Part-time lecturer at Université Privée Catholique Saint Joseph."
-      }
-    },
-    {
-      "annee": "2024",
-      "texte": {
-        "fr": "Publication sur les performances des contrôleurs SDN selon les topologies.",
-        "en": "Publication on SDN controller performance across topologies."
-      }
-    },
-    {
-      "annee": "2025",
-      "texte": {
-        "fr": "Quatre publications : détection DDoS (ICSC, AIIoT, ICECET) et comparaison de contrôleurs SDN.",
-        "en": "Four publications: DDoS detection (ICSC, AIIoT, ICECET) and SDN controller comparison."
-      }
-    },
-    {
-      "annee": "2026",
-      "texte": {
-        "fr": "Doctorat en informatique (Université Joseph KI-ZERBO), publication à ICIN et certification PMP.",
-        "en": "PhD in Computer Science (Joseph KI-ZERBO University), ICIN publication and PMP certification."
-      }
-    }
   ]
 }
