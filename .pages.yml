@@ -1,0 +1,1446 @@
+# Configuration de l'espace d'administration (Pages CMS : https://app.pagescms.org)
+# Ce fichier décrit les formulaires d'édition. Inutile de le modifier.
+media:
+- name: images
+  label: Images
+  input: images
+  output: images
+  categories:
+  - image
+- name: documents
+  label: Cours (PDF et documents)
+  input: cours
+  output: cours
+  extensions:
+  - pdf
+  - docx
+  - pptx
+  - xlsx
+  - zip
+content:
+- name: site
+  label: 1. Accueil & coordonnées
+  type: file
+  path: data/site.json
+  fields:
+  - name: nom
+    label: Nom affiché
+    type: string
+    description: Le dernier mot apparaît en couleur sur la page d'accueil.
+  - name: initiales
+    label: Initiales
+    type: string
+    description: Affichées dans le logo et à la place de la photo si elle manque.
+  - name: photo
+    label: Photo de profil
+    type: image
+    options:
+      media: images
+    description: Photo carrée de préférence (au moins 400 × 400 pixels).
+  - name: accroche
+    label: Accroche (petite ligne au-dessus du nom)
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: string
+    - name: en
+      label: English (facultatif)
+      type: string
+      description: Laissez vide pour reprendre le texte français.
+  - name: role
+    label: Titre / fonction
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: string
+    - name: en
+      label: English (facultatif)
+      type: string
+      description: Laissez vide pour reprendre le texte français.
+  - name: presentation
+    label: Présentation
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: text
+    - name: en
+      label: English (facultatif)
+      type: text
+      description: Laissez vide pour reprendre le texte français.
+  - name: mots_cles
+    label: Mots-clés (étiquettes)
+    type: string
+    list: true
+    description: Pour traduire, écrivez « texte français | english text ». Sans « | », le même texte sert dans les deux langues.
+  - name: affiliation
+    label: Affiliation (carte de profil)
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: text
+    - name: en
+      label: English (facultatif)
+      type: text
+      description: Laissez vide pour reprendre le texte français.
+    description: Une information par ligne.
+  - name: email
+    label: Adresse électronique
+    type: string
+  - name: orcid
+    label: Identifiant ORCID
+    type: string
+    description: 'Exemple : 0009-0005-2472-135X'
+  - name: linkedin
+    label: Lien LinkedIn
+    type: string
+  - name: ville
+    label: Ville et pays
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: string
+    - name: en
+      label: English (facultatif)
+      type: string
+      description: Laissez vide pour reprendre le texte français.
+  - name: statistiques
+    label: Chiffres clés (bandeau sous l'accueil)
+    type: object
+    fields:
+    - name: valeur
+      label: Valeur
+      type: string
+      description: 'Exemple : 06'
+    - name: libelle
+      label: Libellé
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    list: true
+    description: Pensez à mettre à jour le nombre de publications quand vous en ajoutez une.
+  - name: whatsapp
+    label: Numéro WhatsApp
+    type: string
+    description: Format international sans + ni espaces, ex. 22670000000. Laissez vide pour masquer le bouton.
+  - name: rendez_vous
+    label: Lien de prise de rendez-vous
+    type: string
+    description: Calendly, Google Agenda… Laissez vide pour masquer le bouton.
+  - name: formspree
+    label: Adresse Formspree du formulaire
+    type: string
+    description: 'Ex. https://formspree.io/f/xxxxxxx. Vide : le formulaire ouvre la messagerie du visiteur.'
+  - name: titre_onglet
+    label: Titre de l'onglet du navigateur
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: string
+    - name: en
+      label: English (facultatif)
+      type: string
+      description: Laissez vide pour reprendre le texte français.
+  - name: description
+    label: Description pour les moteurs de recherche
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: text
+    - name: en
+      label: English (facultatif)
+      type: text
+      description: Laissez vide pour reprendre le texte français.
+  - name: pied_de_page
+    label: Phrase du pied de page
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: string
+    - name: en
+      label: English (facultatif)
+      type: string
+      description: Laissez vide pour reprendre le texte français.
+- name: profil
+  label: 2. À propos & parcours
+  type: file
+  path: data/profil.json
+  fields:
+  - name: entete
+    label: En-tête de la rubrique
+    type: object
+    fields:
+    - name: surtitre
+      label: Petit titre (au-dessus)
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: intro
+      label: Introduction
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+  - name: diplomes
+    label: Diplômes (formation académique)
+    type: object
+    fields:
+    - name: titre
+      label: Diplôme
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: detail
+      label: Établissement et détails
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    list: true
+    description: Du plus récent au plus ancien.
+  - name: experiences
+    label: Expérience d'enseignement
+    type: object
+    fields:
+    - name: titre
+      label: Poste et dates
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: detail
+      label: Établissement et détails
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    list: true
+  - name: certifications
+    label: Certifications
+    type: object
+    fields:
+    - name: titre
+      label: Nom de la certification
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: detail
+      label: Détail
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    - name: lien
+      label: Lien de vérification (facultatif)
+      type: string
+      description: Ajoute un bouton « Vérifier la certification ».
+    list: true
+  - name: expertises
+    label: Domaines d'expertise
+    type: string
+    list: true
+    description: Pour traduire, écrivez « texte français | english text ». Sans « | », le même texte sert dans les deux langues.
+  - name: parcours
+    label: Parcours en un coup d'œil (frise)
+    type: object
+    fields:
+    - name: annee
+      label: Année
+      type: string
+    - name: texte
+      label: Événement
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    list: true
+- name: recherche
+  label: 3. Recherche
+  type: file
+  path: data/recherche.json
+  fields:
+  - name: entete
+    label: En-tête de la rubrique
+    type: object
+    fields:
+    - name: surtitre
+      label: Petit titre (au-dessus)
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: intro
+      label: Introduction
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+  - name: problematique
+    label: Problématique
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: text
+    - name: en
+      label: English (facultatif)
+      type: text
+      description: Laissez vide pour reprendre le texte français.
+  - name: axes
+    label: Axes de recherche
+    type: object
+    fields:
+    - name: code
+      label: Numéro court
+      type: string
+      description: Ex. 01 / SDN
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: texte
+      label: Description
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    - name: outils
+      label: Méthodes & outils
+      type: string
+      list: true
+      description: Pour traduire, écrivez « texte français | english text ». Sans « | », le même texte sert dans les deux langues.
+    - name: publications
+      label: Publications associées
+      type: string
+      description: Ex. ICECET 2025 · AIIoT 2025
+    list: true
+  - name: demarche_titre
+    label: Titre de la démarche
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: string
+    - name: en
+      label: English (facultatif)
+      type: string
+      description: Laissez vide pour reprendre le texte français.
+  - name: demarche
+    label: Étapes de la démarche expérimentale
+    type: object
+    fields:
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: texte
+      label: Texte
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    list: true
+- name: publications
+  label: 4. Publications
+  type: file
+  path: data/publications.json
+  fields:
+  - name: entete
+    label: En-tête de la rubrique
+    type: object
+    fields:
+    - name: surtitre
+      label: Petit titre (au-dessus)
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: intro
+      label: Introduction
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+  - name: publications
+    label: Publications
+    type: object
+    description: Elles sont triées automatiquement de la plus récente à la plus ancienne.
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{annee} · {titre}'
+    fields:
+    - name: annee
+      label: Année
+      type: string
+      required: true
+    - name: titre
+      label: Titre de l'article
+      type: string
+      required: true
+    - name: auteurs
+      label: Auteurs
+      type: string
+    - name: revue
+      label: Conférence ou revue
+      type: string
+    - name: resume
+      label: Résumé court
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    - name: doi
+      label: DOI
+      type: string
+      description: Ex. 10.1109/ICIN69025.2026.11481850 — le lien est créé automatiquement.
+    - name: lien
+      label: Autre lien (facultatif)
+      type: string
+      description: Si l'article n'a pas de DOI.
+- name: projets
+  label: 5. Projets & encadrement
+  type: file
+  path: data/projets.json
+  fields:
+  - name: entete
+    label: En-tête de la rubrique
+    type: object
+    fields:
+    - name: surtitre
+      label: Petit titre (au-dessus)
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: intro
+      label: Introduction
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+  - name: principal
+    label: Projet principal
+    type: object
+    fields:
+    - name: surtitre
+      label: Petit titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: titre
+      label: Nom du projet
+      type: string
+    - name: texte
+      label: Description
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    - name: etapes
+      label: Étapes
+      type: object
+      fields:
+      - name: titre
+        label: Titre
+        type: object
+        fields:
+        - name: fr
+          label: Français
+          type: string
+        - name: en
+          label: English (facultatif)
+          type: string
+          description: Laissez vide pour reprendre le texte français.
+      - name: texte
+        label: Texte
+        type: object
+        fields:
+        - name: fr
+          label: Français
+          type: text
+        - name: en
+          label: English (facultatif)
+          type: text
+          description: Laissez vide pour reprendre le texte français.
+      list: true
+    - name: outils
+      label: Outils
+      type: string
+      list: true
+      description: Pour traduire, écrivez « texte français | english text ». Sans « | », le même texte sert dans les deux langues.
+    - name: liens
+      label: Liens vers les publications
+      type: object
+      fields:
+      - name: libelle
+        label: Texte du lien
+        type: string
+      - name: url
+        label: Adresse
+        type: string
+      list: true
+  - name: autres
+    label: Autres projets
+    type: object
+    fields:
+    - name: surtitre
+      label: Petit titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: texte
+      label: Description
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    - name: outils
+      label: Outils
+      type: string
+      list: true
+      description: Pour traduire, écrivez « texte français | english text ». Sans « | », le même texte sert dans les deux langues.
+    list: true
+  - name: encadrement
+    label: Encadrement
+    type: object
+    fields:
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: points
+      label: Points
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+      list: true
+- name: enseignement
+  label: 6. Enseignement
+  type: file
+  path: data/enseignement.json
+  fields:
+  - name: entete
+    label: En-tête de la rubrique
+    type: object
+    fields:
+    - name: surtitre
+      label: Petit titre (au-dessus)
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: intro
+      label: Introduction
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+  - name: postes
+    label: Postes d'enseignement
+    type: object
+    fields:
+    - name: niveau
+      label: Niveau
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: etablissement
+      label: Établissement
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: fonction
+      label: Fonction et dates
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: texte
+      label: Description
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    - name: matieres
+      label: Matières
+      type: string
+      list: true
+      description: Pour traduire, écrivez « texte français | english text ». Sans « | », le même texte sert dans les deux langues.
+    list: true
+  - name: demarche_titre
+    label: Titre de la démarche pédagogique
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: string
+    - name: en
+      label: English (facultatif)
+      type: string
+      description: Laissez vide pour reprendre le texte français.
+  - name: demarche
+    label: Principes pédagogiques
+    type: object
+    fields:
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: texte
+      label: Texte
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    list: true
+  - name: domaines_titre
+    label: Titre des domaines d'enseignement
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: string
+    - name: en
+      label: English (facultatif)
+      type: string
+      description: Laissez vide pour reprendre le texte français.
+  - name: domaines
+    label: Domaines d'enseignement
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: string
+    - name: en
+      label: English (facultatif)
+      type: string
+      description: Laissez vide pour reprendre le texte français.
+    list: true
+  - name: outils_titre
+    label: Titre des outils pédagogiques
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: string
+    - name: en
+      label: English (facultatif)
+      type: string
+      description: Laissez vide pour reprendre le texte français.
+  - name: outils_texte
+    label: Texte sur les outils
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: text
+    - name: en
+      label: English (facultatif)
+      type: text
+      description: Laissez vide pour reprendre le texte français.
+  - name: outils
+    label: Outils
+    type: string
+    list: true
+    description: Pour traduire, écrivez « texte français | english text ». Sans « | », le même texte sert dans les deux langues.
+- name: cours
+  label: 7. Cours à télécharger (PDF)
+  type: file
+  path: data/cours.json
+  fields:
+  - name: cours
+    label: Cours et exercices
+    type: object
+    fields:
+    - name: titre
+      label: Titre du cours
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+      required: true
+    - name: description
+      label: Description
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    - name: categorie
+      label: Catégorie
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+      description: Ex. Réseaux. Les cours de même catégorie sont regroupés par un filtre.
+    - name: niveau
+      label: Niveau
+      type: string
+      description: Ex. Licence 3
+    - name: annee
+      label: Année
+      type: string
+    - name: fichier
+      label: Fichier
+      type: file
+      required: true
+      options:
+        media: documents
+      description: Envoyez le PDF (ou un autre document) ici.
+    - name: taille
+      label: Taille du fichier (facultatif)
+      type: string
+      description: Ex. 2,4 Mo
+    - name: video
+      label: Lien vidéo (facultatif)
+      type: string
+      description: YouTube ou autre.
+    list: true
+    description: Ajoutez un cours avec le bouton « Add an entry » puis envoyez le fichier PDF.
+- name: ressources
+  label: 8. Quiz, glossaire & conseils
+  type: file
+  path: data/ressources.json
+  fields:
+  - name: entete
+    label: En-tête de la rubrique
+    type: object
+    fields:
+    - name: surtitre
+      label: Petit titre (au-dessus)
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: intro
+      label: Introduction
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+  - name: quiz
+    label: Quiz
+    type: object
+    fields:
+    - name: question
+      label: Question
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    - name: choix
+      label: Réponses proposées
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+      list: true
+      description: Au moins 2 réponses.
+    - name: bonne_reponse
+      label: Numéro de la bonne réponse
+      type: number
+      description: 1 = première réponse de la liste, 2 = deuxième, etc.
+    - name: explication
+      label: Explication affichée après la réponse
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    list: true
+  - name: glossaire
+    label: Glossaire
+    type: object
+    fields:
+    - name: terme
+      label: Terme
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: definition
+      label: Définition
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    list: true
+    description: Les termes sont classés automatiquement par ordre alphabétique.
+  - name: conseils_titre
+    label: Titre des conseils
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: string
+    - name: en
+      label: English (facultatif)
+      type: string
+      description: Laissez vide pour reprendre le texte français.
+  - name: conseils
+    label: Conseils de cybersécurité
+    type: object
+    fields:
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: texte
+      label: Texte
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    list: true
+  - name: article
+    label: Article de vulgarisation
+    type: object
+    fields:
+    - name: surtitre
+      label: Petit titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: paragraphes
+      label: Paragraphes
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+      list: true
+- name: formations
+  label: 9. Formations proposées
+  type: file
+  path: data/formations.json
+  fields:
+  - name: entete
+    label: En-tête de la rubrique
+    type: object
+    fields:
+    - name: surtitre
+      label: Petit titre (au-dessus)
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: intro
+      label: Introduction
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+  - name: formations
+    label: Formations
+    type: object
+    fields:
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: texte
+      label: Description
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    - name: public
+      label: Public visé
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    - name: contenus
+      label: Contenus
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+      list: true
+    - name: sujet_courriel
+      label: Objet du courriel de demande
+      type: string
+      description: Ex. Demande de formation - Cybersécurité
+    list: true
+  - name: deroulement_titre
+    label: Titre du déroulement
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: string
+    - name: en
+      label: English (facultatif)
+      type: string
+      description: Laissez vide pour reprendre le texte français.
+  - name: deroulement
+    label: Étapes d'une intervention
+    type: object
+    fields:
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: texte
+      label: Texte
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    list: true
+- name: contact
+  label: 10. Contact & collaborations
+  type: file
+  path: data/contact.json
+  fields:
+  - name: entete
+    label: En-tête de la rubrique
+    type: object
+    fields:
+    - name: surtitre
+      label: Petit titre (au-dessus)
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: intro
+      label: Introduction
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+  - name: collaborations
+    label: Façons de collaborer
+    type: object
+    fields:
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: texte
+      label: Description
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+    - name: sujet_courriel
+      label: Objet du courriel
+      type: string
+    list: true
+  - name: bandeau
+    label: Bandeau de contact
+    type: object
+    fields:
+    - name: surtitre
+      label: Petit titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: titre
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English (facultatif)
+        type: string
+        description: Laissez vide pour reprendre le texte français.
+    - name: texte
+      label: Texte
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English (facultatif)
+        type: text
+        description: Laissez vide pour reprendre le texte français.
+  - name: formulaire_titre
+    label: Titre du formulaire
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: string
+    - name: en
+      label: English (facultatif)
+      type: string
+      description: Laissez vide pour reprendre le texte français.
+  - name: formulaire_intro
+    label: Phrase sous le titre du formulaire
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: string
+    - name: en
+      label: English (facultatif)
+      type: string
+      description: Laissez vide pour reprendre le texte français.
+  - name: objets
+    label: Objets proposés dans le formulaire
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: string
+    - name: en
+      label: English (facultatif)
+      type: string
+      description: Laissez vide pour reprendre le texte français.
+    list: true
