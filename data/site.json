@@ -1,21 +1,13 @@
 {
   "nom": "Dr Rolph Abraham YAO",
-  "initiales": "RY",
+  "initiales": "RAY",
   "photo": "images/photo.jpg",
-  "titre_onglet": {
-    "fr": "Dr Rolph Abraham YAO | Recherche, cybersécurité & enseignement",
-    "en": "Dr Rolph Abraham YAO | Research, Cybersecurity & Teaching"
-  },
-  "description": {
-    "fr": "Portfolio académique de Dr Rolph Abraham YAO : cybersécurité, réseaux SDN, détection DDoS, intelligence artificielle, recherche, enseignement et formation.",
-    "en": "Academic portfolio of Dr Rolph Abraham YAO: cybersecurity, SDN, DDoS detection, artificial intelligence, research, teaching and training."
-  },
   "accroche": {
     "fr": "Recherche · Innovation · Transmission",
     "en": "Research · Innovation · Education"
   },
   "role": {
-    "fr": "Docteur en informatique · Réseaux SDN · Cybersécurité & intelligence artificielle",
+    "fr": "Docteur en informatique - Cybersécurité & intelligence artificielle",
     "en": "PhD in Computer Science · SDN · Cybersecurity & Artificial Intelligence"
   },
   "presentation": {
@@ -24,10 +16,9 @@
   },
   "mots_cles": [
     "Software-Defined Networking",
-    "DDoS Detection",
     "Machine Learning",
-    "Federated Learning",
-    "Pédagogie & formation | Pedagogy & training"
+    "Pédagogie & formation | Pedagogy & training",
+    "Security"
   ],
   "affiliation": {
     "fr": "Université Joseph KI-ZERBO\nLaboratoire de Mathématiques et Informatique (LAMI)\nOuagadougou · Burkina Faso",
@@ -63,9 +54,14 @@
       }
     }
   ],
-  "whatsapp": "",
-  "rendez_vous": "",
-  "formspree": "",
+  "titre_onglet": {
+    "fr": "Dr Rolph Abraham YAO | Recherche, cybersécurité & enseignement",
+    "en": "Dr Rolph Abraham YAO | Research, Cybersecurity & Teaching"
+  },
+  "description": {
+    "fr": "Portfolio académique de Dr Rolph Abraham YAO : cybersécurité, réseaux SDN, détection DDoS, intelligence artificielle, recherche, enseignement et formation.",
+    "en": "Academic portfolio of Dr Rolph Abraham YAO: cybersecurity, SDN, DDoS detection, artificial intelligence, research, teaching and training."
+  },
   "pied_de_page": {
     "fr": "Recherche · Enseignement · Innovation",
     "en": "Research · Teaching · Innovation"
