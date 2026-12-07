@@ -1,24 +1,33 @@
 {
   "nom": "Dr Rolph Abraham YAO",
-  "initiales": "RAY",
+  "initiales": "RY",
   "photo": "images/photo.jpg",
+  "titre_onglet": {
+    "fr": "Dr Rolph Abraham YAO | Recherche, cybersécurité & enseignement",
+    "en": "Dr Rolph Abraham YAO | Research, Cybersecurity & Teaching"
+  },
+  "description": {
+    "fr": "Portfolio académique de Dr Rolph Abraham YAO : cybersécurité, réseaux SDN, détection DDoS, intelligence artificielle, recherche, enseignement et formation.",
+    "en": "Academic portfolio of Dr Rolph Abraham YAO: cybersecurity, SDN, DDoS detection, artificial intelligence, research, teaching and training."
+  },
   "accroche": {
-    "fr": "Recherche · Innovation · Transmission",
-    "en": "Research · Innovation · Education"
+    "fr": "Enseignant-chercheur · Cybersécurité · Réseaux intelligents",
+    "en": "Lecturer-researcher · Cybersecurity · Intelligent networks"
   },
   "role": {
-    "fr": "Docteur en informatique - Cybersécurité & intelligence artificielle",
-    "en": "PhD in Computer Science · SDN · Cybersecurity & Artificial Intelligence"
+    "fr": "Docteur en informatique, je conçois des réseaux capables de détecter les cyberattaques, et je forme celles et ceux qui les protégeront demain.",
+    "en": "PhD in Computer Science, I design networks that can detect cyberattacks, and I train the people who will protect them tomorrow."
   },
   "presentation": {
-    "fr": "Je mène des recherches sur la sécurité des réseaux programmables, la détection des attaques DDoS et l'apprentissage automatique, avec un intérêt particulier pour les approches hybrides et fédérées. J'enseigne également l'informatique, l'électronique et les technologies des réseaux.",
-    "en": "My research focuses on programmable network security, DDoS attack detection and machine learning, with particular interest in hybrid and federated approaches. I also teach computer science, electronics and networking technologies."
+    "fr": "Mes recherches partent d’une question concrète : comment un réseau programmable (SDN) peut-il reconnaître une attaque DDoS à temps, et apprendre avec d’autres réseaux sans exposer leurs données ? J’y réponds par l’expérimentation, en combinant entropie, modèles hybrides et apprentissage fédéré. Enseignant au lycée technique comme à l’université, je relie la recherche, la salle de classe et le terrain.",
+    "en": "My research starts from a concrete question: how can a programmable network (SDN) recognise a DDoS attack in time, and learn alongside other networks without exposing their data? I answer it through experimentation, combining entropy, hybrid models and federated learning. Teaching in both technical secondary school and university, I connect research, the classroom and real-world practice."
   },
   "mots_cles": [
     "Software-Defined Networking",
+    "DDoS Detection",
     "Machine Learning",
-    "Pédagogie & formation | Pedagogy & training",
-    "Security"
+    "Federated Learning",
+    "Pédagogie & formation | Pedagogy & training"
   ],
   "affiliation": {
     "fr": "Université Joseph KI-ZERBO\nLaboratoire de Mathématiques et Informatique (LAMI)\nOuagadougou · Burkina Faso",
@@ -54,14 +63,9 @@
       }
     }
   ],
-  "titre_onglet": {
-    "fr": "Dr Rolph Abraham YAO | Recherche, cybersécurité & enseignement",
-    "en": "Dr Rolph Abraham YAO | Research, Cybersecurity & Teaching"
-  },
-  "description": {
-    "fr": "Portfolio académique de Dr Rolph Abraham YAO : cybersécurité, réseaux SDN, détection DDoS, intelligence artificielle, recherche, enseignement et formation.",
-    "en": "Academic portfolio of Dr Rolph Abraham YAO: cybersecurity, SDN, DDoS detection, artificial intelligence, research, teaching and training."
-  },
+  "whatsapp": "",
+  "rendez_vous": "",
+  "formspree": "",
   "pied_de_page": {
     "fr": "Recherche · Enseignement · Innovation",
     "en": "Research · Teaching · Innovation"
