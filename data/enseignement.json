@@ -47,18 +47,53 @@
         "en": "Université Privée Catholique Saint Joseph"
       },
       "fonction": {
-        "fr": "Enseignant vacataire · depuis 2022",
+        "fr": "Enseignant vacataire · 2022 - 2026",
         "en": "Part-time lecturer · since 2022"
       },
       "texte": {
-        "fr": "Réseaux, cybersécurité, programmation Python et outils d’intelligence artificielle, en lien avec mes travaux de recherche.",
-        "en": "Networking, cybersecurity, Python programming and AI tools, closely linked to my research."
+        "fr": "Réseaux industriels d'automates programmables, Asservissement, Projets."
       },
       "matieres": [
-        "Réseaux | Networking",
-        "Cybersécurité | Cybersecurity",
-        "Python",
-        "IA | AI"
+        "Réseaux industriels d'automates programmables",
+        "Asservissement",
+        "Projets"
+      ]
+    },
+    {
+      "niveau": {
+        "fr": "Enseignement supérieur"
+      },
+      "etablissement": {
+        "fr": "DADOH University"
+      },
+      "fonction": {
+        "fr": "Enseignant vacataire · 2026"
+      },
+      "texte": {
+        "fr": "Infrastructures physiques des réseaux, Cybersécurité, Réseaux mobiles."
+      },
+      "matieres": [
+        "Infrastructures physiques des réseaux",
+        "Cybersécurité",
+        "Réseaux mobiles"
+      ]
+    },
+    {
+      "niveau": {
+        "fr": "Enseignement supérieur"
+      },
+      "etablissement": {
+        "fr": "CERPAMAD"
+      },
+      "fonction": {
+        "fr": "Enseignant vacataire · 2023"
+      },
+      "texte": {
+        "fr": "Electronique numérique, CAO"
+      },
+      "matieres": [
+        "Electronique numérique",
+        "Electronique numérique, CAO"
       ]
     }
   ],
