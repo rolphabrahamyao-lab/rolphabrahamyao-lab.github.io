@@ -1,3 +1,14 @@
 {
-  "cours": []
+  "cours": [
+    {
+      "titre": {
+        "fr": "Réseaux industriels d'automates programmables"
+      },
+      "categorie": {
+        "fr": "Génie électrique"
+      },
+      "niveau": "Licence 3",
+      "fichier": "cours/Réseaux industriels d'automates.pdf"
+    }
+  ]
 }
