@@ -16,111 +16,94 @@
   "formations": [
     {
       "titre": {
-        "fr": "Cybersécurité appliquée",
+        "fr": "Cybersécurité de base",
         "en": "Applied cybersecurity"
       },
       "texte": {
-        "fr": "Comprendre les principales menaces et adopter les bons réflexes pour protéger postes, comptes et réseaux.",
+        "fr": "•\tIdentifier les principales menaces informatiques (phishing, malwares, DDoS, ransomware).\n•\tMettre en place des bonnes pratiques de sécurité au niveau utilisateur et réseau.\n•\tUtiliser des outils de cybersécurité (Wireshark, Nmap, antivirus, pare-feu).\n•\tRéaliser un mini-audit de sécurité ou sécuriser un poste de travail.",
         "en": "Understand the main threats and adopt good habits to protect workstations, accounts and networks."
       },
       "public": {
-        "fr": "Étudiants, enseignants, personnels et professionnels non spécialistes.",
-        "en": "Students, teachers, staff and non-specialist professionals."
+        "fr": "Etudiants en informatique, techniciens réseaux, employés d’entreprise voulant renforcer leur sécurité numérique."
       },
       "contenus": [
         {
-          "fr": "Panorama des menaces : phishing, malwares, DDoS",
-          "en": "Threat landscape: phishing, malware, DDoS"
+          "fr": "Introduction à la cybersécurité (15h)"
         },
         {
-          "fr": "Sécurité des postes, des comptes et des mots de passe",
-          "en": "Workstation, account and password security"
+          "fr": "Réseaux et sécurité (15h)"
         },
         {
-          "fr": "Analyse du trafic avec Wireshark",
-          "en": "Traffic analysis with Wireshark"
+          "fr": "Sécurité des systèmes et outils pratiques (15h)"
         },
         {
-          "fr": "Découverte du réseau avec Nmap",
-          "en": "Network discovery with Nmap"
-        },
-        {
-          "fr": "Bonnes pratiques et sensibilisation",
-          "en": "Best practices and awareness"
+          "fr": "Étude de cas et projet final (15h"
         }
       ],
       "sujet_courriel": "Demande de formation - Cybersécurité"
     },
     {
       "titre": {
-        "fr": "Python & intelligence artificielle",
-        "en": "Python & artificial intelligence"
+        "fr": "Intelligence Artificielle appliquée"
       },
       "texte": {
-        "fr": "Prendre en main Python et les bases du machine learning à travers des projets pratiques.",
-        "en": "Get started with Python and machine-learning fundamentals through hands-on projects."
+        "fr": "• Comprendre les concepts fondamentaux de l’Intelligence Artificielle et du Machine Learning.\n• Manipuler des données avec Pandas et NumPy.\n• Construire et évaluer des modèles de classification et de régression.\n• Utiliser scikit-learn et TensorFlow/Keras pour créer des modèles simples.\n• Réaliser un projet IA appliqué (prédiction ou classification)."
       },
       "public": {
-        "fr": "Étudiants, enseignants et professionnels souhaitant s’initier.",
+        "fr": "Etudiants en informatique, data analysts débutants, ingénieurs souhaitant découvrir l’IA.",
         "en": "Students, teachers and professionals who want to get started."
       },
       "contenus": [
         {
-          "fr": "Bases de la programmation Python",
-          "en": "Python programming basics"
+          "fr": "Introduction à l’IA et Python pour la data (15h)"
         },
         {
-          "fr": "Manipulation et analyse de données",
-          "en": "Data handling and analysis"
+          "fr": "Prétraitement et visualisation des données (15h)"
         },
         {
-          "fr": "Principes du machine learning : classification, évaluation",
-          "en": "Machine-learning principles: classification, evaluation"
+          "fr": "Introduction au Machine Learning supervisé (15h)"
         },
         {
-          "fr": "Mini-projet sur un jeu de données",
+          "fr": "Classification avec Scikit-learn (15h)",
           "en": "Mini-project on a dataset"
         },
         {
-          "fr": "Usage responsable des outils d’IA",
-          "en": "Responsible use of AI tools"
+          "fr": "Introduction au Deep Learning (15h)"
+        },
+        {
+          "fr": "Cas pratiques d’IA appliquée (15h)"
+        },
+        {
+          "fr": "Optimisation et bonnes pratiques (15h)"
+        },
+        {
+          "fr": "Projet final (15h)"
         }
       ],
       "sujet_courriel": "Demande de formation - Python et IA"
     },
     {
       "titre": {
-        "fr": "Réseaux & ingénierie pédagogique",
-        "en": "Networking & instructional design"
+        "fr": "Programmation Python"
       },
       "texte": {
-        "fr": "Maîtriser les infrastructures réseau et concevoir des activités pédagogiques fondées sur la simulation.",
-        "en": "Master network infrastructure and design learning activities built on simulation."
+        "fr": "• Comprendre les bases de la programmation (algorithmes, variables, structures de contrôle).\n• Développer des scripts simples en Python pour automatiser des tâches.\n• Manipuler des fichiers et des données (CSV, TXT, JSON).\n• Créer un mini-projet pratique en Python (calculatrice, jeu, analyse de données)."
       },
       "public": {
-        "fr": "Enseignants, formateurs, ingénieurs et responsables de programmes.",
-        "en": "Teachers, trainers, engineers and program managers."
+        "fr": "Débutants en informatique ou personnes souhaitant s’initier à la programmation"
       },
       "contenus": [
         {
-          "fr": "Architecture réseau et infrastructures physiques",
-          "en": "Network architecture and physical infrastructure"
+          "fr": "Introduction et bases de Python (15h)"
         },
         {
-          "fr": "SDN et contrôleurs (Ryu, ONOS…)",
-          "en": "SDN and controllers (Ryu, ONOS…)"
+          "fr": "Boucles, fonctions et structures de données (15h)"
         },
         {
-          "fr": "Émulation de réseaux avec Mininet",
-          "en": "Network emulation with Mininet"
+          "fr": "Gestion de fichiers et bibliothèques (15h)"
         },
         {
-          "fr": "Objectifs, activités et évaluation pédagogiques",
-          "en": "Learning objectives, activities and assessment"
-        },
-        {
-          "fr": "Intégrer la simulation dans ses cours",
-          "en": "Integrating simulation into your courses"
+          "fr": "Projet pratique et consolidation (15h)"
         }
       ],
       "sujet_courriel": "Demande de formation - Réseaux et pédagogie"
