@@ -2,20 +2,11 @@
   "nom": "Dr Rolph Abraham YAO",
   "initiales": "RY",
   "photo": "images/photo.jpg",
-  "titre_onglet": {
-    "fr": "Dr Rolph Abraham YAO | Recherche, cybersécurité & enseignement",
-    "en": "Dr Rolph Abraham YAO | Research, Cybersecurity & Teaching"
-  },
-  "description": {
-    "fr": "Portfolio académique de Dr Rolph Abraham YAO : cybersécurité, réseaux SDN, détection DDoS, intelligence artificielle, recherche, enseignement et formation.",
-    "en": "Academic portfolio of Dr Rolph Abraham YAO: cybersecurity, SDN, DDoS detection, artificial intelligence, research, teaching and training."
-  },
   "accroche": {
-    "fr": "Enseignant-chercheur · Cybersécurité · Réseaux intelligents",
-    "en": "Lecturer-researcher · Cybersecurity · Intelligent networks"
+    "fr": "Enseignant · Cybersécurité · Réseaux intelligents"
   },
   "role": {
-    "fr": "Docteur en informatique, je conçois des réseaux capables de détecter les cyberattaques, et je forme celles et ceux qui les protégeront demain.",
+    "fr": "Docteur en sécurité informatique",
     "en": "PhD in Computer Science, I design networks that can detect cyberattacks, and I train the people who will protect them tomorrow."
   },
   "presentation": {
@@ -56,9 +47,14 @@
       }
     }
   ],
-  "whatsapp": "",
-  "rendez_vous": "",
-  "formspree": "",
+  "titre_onglet": {
+    "fr": "Dr Rolph Abraham YAO | Recherche, cybersécurité & enseignement",
+    "en": "Dr Rolph Abraham YAO | Research, Cybersecurity & Teaching"
+  },
+  "description": {
+    "fr": "Portfolio académique de Dr Rolph Abraham YAO : cybersécurité, réseaux SDN, détection DDoS, intelligence artificielle, recherche, enseignement et formation.",
+    "en": "Academic portfolio of Dr Rolph Abraham YAO: cybersecurity, SDN, DDoS detection, artificial intelligence, research, teaching and training."
+  },
   "pied_de_page": {
     "fr": "Recherche · Enseignement · Innovation",
     "en": "Research · Teaching · Innovation"
