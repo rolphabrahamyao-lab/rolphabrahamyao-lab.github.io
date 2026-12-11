@@ -9,6 +9,16 @@
       },
       "niveau": "Licence 3",
       "fichier": "cours/Réseaux industriels d'automates.pdf"
+    },
+    {
+      "titre": {
+        "fr": "Electronique numérique"
+      },
+      "categorie": {
+        "fr": "Génie électrique"
+      },
+      "niveau": "Licence 3",
+      "fichier": "cours/Electronique numérique.pdf"
     }
   ]
 }
